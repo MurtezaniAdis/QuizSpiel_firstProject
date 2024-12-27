@@ -1,6 +1,7 @@
 module at.ac.quizmaker {
     requires javafx.controls;
     requires javafx.fxml;
+    requires java.desktop;
 
 
     opens at.ac.quizmaker to javafx.fxml;
