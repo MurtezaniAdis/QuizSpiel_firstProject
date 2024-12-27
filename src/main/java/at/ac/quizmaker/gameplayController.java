@@ -11,13 +11,6 @@ import javafx.stage.Stage;
 import java.io.IOException;
 
 public class gameplayController {
-    @FXML
-    private Label welcomeText;
-
-    @FXML
-    protected void onHelloButtonClick() {
-        welcomeText.setText("Wer wird Millionär?");
-    }
 
     public void goToResultpage(ActionEvent actionEvent) throws IOException {
         FXMLLoader fxmlLoader = new FXMLLoader(getClass().getResource("resultpage.fxml"));
