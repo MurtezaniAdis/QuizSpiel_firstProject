@@ -6,11 +6,23 @@ import javafx.fxml.FXMLLoader;
 import javafx.scene.Node;
 import javafx.scene.Scene;
 import javafx.scene.control.Label;
+import javafx.scene.layout.HBox;
 import javafx.stage.Stage;
 
+import java.awt.*;
 import java.io.IOException;
+import java.io.Serial;
 
 public class gameplayController {
+
+    @FXML
+    private Label questionTitle;
+    @FXML
+    private Label questionText;
+    @FXML
+    private HBox hBoxAB;
+    @FXML
+    private HBox hBoxCD;
 
     public void goToResultpage(ActionEvent actionEvent) throws IOException {
         FXMLLoader fxmlLoader = new FXMLLoader(getClass().getResource("resultpage.fxml"));
