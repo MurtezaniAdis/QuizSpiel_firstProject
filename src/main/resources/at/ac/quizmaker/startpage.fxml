@@ -1,15 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
 
-<?import javafx.geometry.Insets?>
-<?import javafx.scene.control.Button?>
-<?import javafx.scene.control.Label?>
-<?import javafx.scene.layout.VBox?>
+<BorderPane xmlns:fx="http://javafx.com/fxml" fx:controller="controllers.startpageController">
+    <!-- Titelbereich -->
+    <top>
+        <VBox alignment="CENTER" spacing="10" BorderPane.alignment="CENTER">
+            <Label text="Wer wird Millionär?" style="-fx-font-size: 36px; -fx-font-weight: bold; -fx-text-fill: black;" />
+            <Label text="Das ultimative Quizspiel" style="-fx-font-size: 18px; -fx-text-fill: gray;" />
+        </VBox>
+    </top>
 
-<VBox alignment="CENTER" prefHeight="600.0" prefWidth="800.0" spacing="20.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="at.ac.quizmaker.startpageController">
-    <padding>
-        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
-    </padding>
-
-    <Label fx:id="welcomeText" text="This is Startpage. " />
-   <Button mnemonicParsing="false" onAction="#goToGameplay" text="Go To Gameplay" />
-</VBox>
+    <!-- Hauptmenü -->
+    <center>
+        <VBox alignment="CENTER" spacing="20" BorderPane.alignment="CENTER">
+            <Button text="Spiel starten" fx:id="btnStart" styleClass="menu-button" onAction="#startGame" prefHeight="50" prefWidth="200" />
+                <!--<Button text="Anweisungen" fx:id="btnInstructions" styleClass="menu-button" onAction="#showInstructions" /> -->
+            <Button text="Beenden" fx:id="btnExit" styleClass="menu-button" onAction="#exitGame" prefHeight="50" prefWidth="200"/>
+        </VBox>
+    </center>
+</BorderPane>
