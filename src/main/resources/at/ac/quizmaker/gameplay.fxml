@@ -29,8 +29,14 @@
                 <VBox.margin>
                     <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
                 </VBox.margin>
-                <Button maxHeight="60.0" maxWidth="250.0" mnemonicParsing="false" prefHeight="60.0" prefWidth="250.0" text="A" />
-                <Button maxHeight="60.0" maxWidth="250.0" mnemonicParsing="false" prefHeight="60.0" prefWidth="250.0" text="B" />
+                <Button maxHeight="60.0" maxWidth="250.0" mnemonicParsing="false" prefHeight="60.0" prefWidth="250.0">
+               <graphic>
+                  <Label text="Label" />
+               </graphic></Button>
+                <Button maxHeight="60.0" maxWidth="250.0" mnemonicParsing="false" prefHeight="60.0" prefWidth="250.0">
+               <graphic>
+                  <Label text="Label" />
+               </graphic></Button>
             </HBox>
             <HBox fx:id="hBoxCD" prefHeight="100.0" prefWidth="200.0" spacing="20.0">
                 <VBox.margin>
@@ -39,8 +45,14 @@
                 <padding>
                     <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
                 </padding>
-                <Button maxHeight="60.0" maxWidth="250.0" mnemonicParsing="false" prefHeight="60.0" prefWidth="250.0" text="C" />
-                <Button maxHeight="60.0" maxWidth="250.0" mnemonicParsing="false" prefHeight="60.0" prefWidth="250.0" text="D" />
+                <Button maxHeight="60.0" maxWidth="250.0" mnemonicParsing="false" prefHeight="60.0" prefWidth="250.0">
+               <graphic>
+                  <Label text="Label" />
+               </graphic></Button>
+                <Button maxHeight="60.0" maxWidth="250.0" mnemonicParsing="false" prefHeight="60.0" prefWidth="250.0">
+               <graphic>
+                  <Label text="Label" />
+               </graphic></Button>
             </HBox>
         </VBox>
         <Button mnemonicParsing="false" onAction="#goToResultpage" text="Go To Resultpage" />
