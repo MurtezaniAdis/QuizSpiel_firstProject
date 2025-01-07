@@ -24,6 +24,18 @@ public class gameplayController {
     @FXML
     private HBox hBoxCD;
 
+    @FXML
+    private Label optionA;
+
+    @FXML
+    private Label optionB;
+
+    @FXML
+    private Label optionC;
+
+    @FXML
+    private Label optionD;
+
     public void goToResultpage(ActionEvent actionEvent) throws IOException {
         FXMLLoader fxmlLoader = new FXMLLoader(getClass().getResource("resultpage.fxml"));
         Stage stage = (Stage)((Node)actionEvent.getSource()).getScene().getWindow();

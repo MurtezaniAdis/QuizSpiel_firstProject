@@ -31,11 +31,11 @@
                 </VBox.margin>
                 <Button maxHeight="60.0" maxWidth="250.0" mnemonicParsing="false" prefHeight="60.0" prefWidth="250.0">
                <graphic>
-                  <Label text="Label" />
+                  <Label fx:id="optionA" text="A" />
                </graphic></Button>
                 <Button maxHeight="60.0" maxWidth="250.0" mnemonicParsing="false" prefHeight="60.0" prefWidth="250.0">
                <graphic>
-                  <Label text="Label" />
+                  <Label fx:id="optionB" text="B" />
                </graphic></Button>
             </HBox>
             <HBox fx:id="hBoxCD" prefHeight="100.0" prefWidth="200.0" spacing="20.0">
@@ -47,11 +47,11 @@
                 </padding>
                 <Button maxHeight="60.0" maxWidth="250.0" mnemonicParsing="false" prefHeight="60.0" prefWidth="250.0">
                <graphic>
-                  <Label text="Label" />
+                  <Label fx:id="optionC" text="C" />
                </graphic></Button>
                 <Button maxHeight="60.0" maxWidth="250.0" mnemonicParsing="false" prefHeight="60.0" prefWidth="250.0">
                <graphic>
-                  <Label text="Label" />
+                  <Label fx:id="optionD" text="D" />
                </graphic></Button>
             </HBox>
         </VBox>
