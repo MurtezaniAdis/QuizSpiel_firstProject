@@ -1,0 +1,11 @@
+.option{
+    -fx-background-color: #c5c5c5;
+}
+
+.rightAnswer{
+    -fx-background-color: #5ee153;
+}
+
+.wrongAnswer{
+    -fx-background-color: #e63a3a;
+}
