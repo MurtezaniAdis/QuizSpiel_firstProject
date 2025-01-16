@@ -26,3 +26,32 @@ public class gameplayController {
         stage.setScene(new Scene(fxmlLoader.load()));
     }
 }
+/*
+EXAMPLE CODE FORM CHATGPT TO PASS THE POINTS FROM gameplayController to resultpageController
+public class gameplayController {
+
+    //test
+    private int points = 1000;
+
+    @FXML
+    private Label welcomeText;
+
+    @FXML
+    protected void onHelloButtonClick() {
+        welcomeText.setText("Wer wird Millionär?");
+    }
+
+    public void goToResultpage(ActionEvent actionEvent) throws IOException {
+        FXMLLoader fxmlLoader = new FXMLLoader(getClass().getResource("resultpage.fxml"));
+        Scene scene = new Scene(fxmlLoader.load());
+
+        // Access the resultpageController to pass the points
+        resultpageController controller = fxmlLoader.getController();
+        controller.displayResult(points); // Pass the points dynamically
+
+        // Switch to the result page
+        Stage stage = (Stage) ((Node) actionEvent.getSource()).getScene().getWindow();
+        stage.setTitle("Resultpage");
+        stage.setScene(scene);
+    }
+ */
