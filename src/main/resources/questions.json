@@ -1,0 +1,46 @@
+[
+    {
+        "frage": "Was ist der Datentyp für ganze Zahlen in Java?",
+        "titel": "Java",
+        "richtigeAntwort": 1,
+        "antworten": [
+            "int",
+            "float",
+            "string",
+            "boolean"
+        ]
+    },
+    {
+        "frage": "Was ist die Hauptstadt von Kanada?",
+        "titel": "Geographie",
+        "richtigeAntwort": 2,
+        "antworten": [
+            "Toronto",
+            "Ottawa",
+            "Vancouver",
+            "Montreal"
+        ]
+    },
+    {
+        "frage": "Wieviel ist 12*8?",
+        "titel": "Rechnen",
+        "richtigeAntwort": 4,
+        "antworten": [
+            "106",
+            "85",
+            "109",
+            "96"
+        ]
+    },
+    {
+        "frage": "Welche Farbe hat ein Apfel?",
+        "titel": "Obst",
+        "richtigeAntwort": 1,
+        "antworten": [
+            "rot",
+            "blau",
+            "gelb",
+            "orange"
+        ]
+    }
+]

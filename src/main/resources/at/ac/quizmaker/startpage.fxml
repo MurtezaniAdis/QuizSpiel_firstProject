@@ -17,8 +17,8 @@
     <center>
         <VBox alignment="CENTER" spacing="20" BorderPane.alignment="CENTER">
             <Button text="Spiel starten" fx:id="btnStart" styleClass="menu-button" onAction="#startGame" prefHeight="50" prefWidth="200" />
-                <!--<Button text="Anweisungen" fx:id="btnInstructions" styleClass="menu-button" onAction="#showInstructions" /> -->
-            <Button text="Beenden" fx:id="btnExit" styleClass="menu-button" onAction="#exitGame" prefHeight="50" prefWidth="200"/>
+            <Button text="Fragen hinzufügen" fx:id="btnAddQuestion" styleClass="menu-button" onAction="#addQuestion" prefHeight="50" prefWidth="200" />
+            <Button text="Beenden" fx:id="btnExit" styleClass="menu-button" onAction="#exitGame" prefHeight="50" prefWidth="200" />
         </VBox>
     </center>
 </BorderPane>

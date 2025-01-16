@@ -16,7 +16,7 @@ public class gameplayController {
 
     @FXML
     protected void onHelloButtonClick() {
-        welcomeText.setText("Wer wird Millionär?");
+        welcomeText.setText("Hallo");
     }
 
     public void goToResultpage(ActionEvent actionEvent) throws IOException {
