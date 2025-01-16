@@ -1,0 +1,6 @@
+/* resultpage.css */
+.root {
+    -fx-background-image: url("rectangle.jpg");
+    -fx-background-size: cover; /* Scale the image to cover the entire scene */
+    -fx-background-repeat: no-repeat; /* Prevent tiling */
+}
