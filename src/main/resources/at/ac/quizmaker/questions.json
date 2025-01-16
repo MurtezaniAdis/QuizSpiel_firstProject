@@ -1,268 +1,32 @@
 [
   {
+    "titel": "Java",
     "frage": "Was ist der Datentyp für ganze Zahlen in Java?",
     "antworten": ["int", "float", "string", "boolean"],
-    "richtigeAntwort": 0,
-    "schwierigkeit": "leicht"
+    "richtigeAntwort": 0
   },
   {
+    "titel": "Varibale",
     "frage": "Was ist der Standardwert für eine int-Variable in Java?",
     "antworten": ["0", "1", "null", "unbestimmt"],
-    "richtigeAntwort": 0,
-    "schwierigkeit": "leicht"
+    "richtigeAntwort": 0
   },
   {
+    "titel": "Start",
     "frage": "Wie nennt man die Methode, die beim Start eines Java-Programms ausgeführt wird?",
     "antworten": ["main()", "init()", "start()", "run()"],
-    "richtigeAntwort": 0,
-    "schwierigkeit": "leicht"
+    "richtigeAntwort": 0
   },
   {
+    "titel": "Schlüsselwort",
     "frage": "Welches Schlüsselwort wird verwendet, um eine Klasse zu erstellen?",
     "antworten": ["class", "create", "define", "new"],
-    "richtigeAntwort": 0,
-    "schwierigkeit": "leicht"
+    "richtigeAntwort": 0
   },
   {
+    "titel": "Methode",
     "frage": "Was ist eine Methode in Java?",
     "antworten": ["Ein Block von Code", "Eine Variable", "Ein Datentyp", "Ein Kommentar"],
-    "richtigeAntwort": 0,
-    "schwierigkeit": "leicht"
-  },
-  {
-    "frage": "Was ist der Rückgabewert einer Methode, die 'void' deklariert ist?",
-    "antworten": ["Keine Rückgabe", "Ein int", "Ein String", "Eine Liste"],
-    "richtigeAntwort": 0,
-    "schwierigkeit": "leicht"
-  },
-  {
-    "frage": "Was ist der Zweck von 'public' in einer Methode?",
-    "antworten": ["Die Methode kann von überall aufgerufen werden", "Die Methode ist privat", "Die Methode hat keine Bedeutung", "Die Methode ist statisch"],
-    "richtigeAntwort": 0,
-    "schwierigkeit": "leicht"
-  },
-  {
-    "frage": "Wie erstellt man ein Array in Java?",
-    "antworten": ["int[] arr = new int[10];", "int arr = new int[10];", "int arr[] = new int[10];", "int arr = int[10];"],
-    "richtigeAntwort": 0,
-    "schwierigkeit": "leicht"
-  },
-  {
-    "frage": "Was ist der Zweck von 'static' in Java?",
-    "antworten": ["Für Klassenmethoden", "Für Instanzmethoden", "Für Variablen", "Für Konstruktoren"],
-    "richtigeAntwort": 0,
-    "schwierigkeit": "leicht"
-  },
-  {
-    "frage": "Was ist der Standardwert für eine String-Variable in Java?",
-    "antworten": ["null", "leerer String", "0", "unbestimmt"],
-    "richtigeAntwort": 0,
-    "schwierigkeit": "leicht"
-  },
-  {
-    "frage": "Wie nennt man die Funktion, die eine Ausnahme behandelt?",
-    "antworten": ["catch()", "throw()", "try()", "finalize()"],
-    "richtigeAntwort": 0,
-    "schwierigkeit": "leicht"
-  },
-  {
-    "frage": "Wie endet eine Anweisung in Java?",
-    "antworten": ["Mit ;", "Mit .", "Mit :", "Mit ,"],
-    "richtigeAntwort": 0,
-    "schwierigkeit": "leicht"
-  },
-  {
-    "frage": "Welches der folgenden ist ein primitiver Datentyp in Java?",
-    "antworten": ["int", "String", "Array", "ArrayList"],
-    "richtigeAntwort": 0,
-    "schwierigkeit": "leicht"
-  },
-  {
-    "frage": "Was ist ein Konstruktor in Java?",
-    "antworten": ["Eine Methode zum Erstellen von Objekten", "Ein Datentyp", "Eine Variable", "Ein Fehler"],
-    "richtigeAntwort": 0,
-    "schwierigkeit": "leicht"
-  },
-  {
-    "frage": "Was ist ein Paket in Java?",
-    "antworten": ["Eine Sammlung von Klassen", "Eine Methode", "Ein Datentyp", "Ein Fehler"],
-    "richtigeAntwort": 0,
-    "schwierigkeit": "leicht"
-  },
-  {
-    "frage": "Wie wird eine Variable deklariert?",
-    "antworten": ["int a;", "var a;", "let a;", "a int;"],
-    "richtigeAntwort": 0,
-    "schwierigkeit": "leicht"
-  },
-
-  {
-    "frage": "Wie nennt man die Sammlung von Code in einer Klasse?",
-    "antworten": ["Attribute", "Methoden", "Funktionen", "Pakete"],
-    "richtigeAntwort": 0,
-    "schwierigkeit": "mittel"
-  },
-  {
-    "frage": "Was ist eine ArrayList?",
-    "antworten": ["Eine dynamische Liste", "Ein fester Array", "Ein Datentyp", "Eine Methode"],
-    "richtigeAntwort": 0,
-    "schwierigkeit": "mittel"
-  },
-  {
-    "frage": "Was ist der Zweck von 'this' in einer Methode?",
-    "antworten": ["Verweist auf das aktuelle Objekt", "Verweist auf die Klasse", "Verweist auf die Methode", "Hat keine Bedeutung"],
-    "richtigeAntwort": 0,
-    "schwierigkeit": "mittel"
-  },
-  {
-    "frage": "Was ist eine abstrakte Klasse in Java?",
-    "antworten": ["Eine Klasse, die nicht instanziiert werden kann", "Eine Klasse mit Fehlern", "Eine Methode", "Ein Datentyp"],
-    "richtigeAntwort": 0,
-    "schwierigkeit": "mittel"
-  },
-  {
-    "frage": "Was ist Polymorphismus in Java?",
-    "antworten": ["Die Fähigkeit, Methoden zu überschreiben", "Die Fähigkeit, Daten zu verbergen", "Die Fähigkeit, Klassen zu erstellen", "Die Fähigkeit, Fehler zu behandeln"],
-    "richtigeAntwort": 0,
-    "schwierigkeit": "mittel"
-  },
-  {
-    "frage": "Was ist eine HashMap?",
-    "antworten": ["Eine Sammlung von Schlüssel-Wert-Paaren", "Eine Liste", "Ein Array", "Ein Fehler"],
-    "richtigeAntwort": 0,
-    "schwierigkeit": "mittel"
-  },
-  {
-    "frage": "Wie implementiert man ein Interface in Java?",
-    "antworten": ["Mit dem Schlüsselwort 'implements'", "Mit dem Schlüsselwort 'extends'", "Mit dem Schlüsselwort 'class'", "Mit dem Schlüsselwort 'interface'"],
-    "richtigeAntwort": 0,
-    "schwierigkeit": "mittel"
-  },
-  {
-    "frage": "Was ist eine lokale Variable?",
-    "antworten": ["Eine Variable, die innerhalb einer Methode deklariert wird", "Eine Variable, die global ist", "Eine Variable, die privat ist", "Eine Methode"],
-    "richtigeAntwort": 0,
-    "schwierigkeit": "mittel"
-  },
-  {
-    "frage": "Was ist ein Getter in Java?",
-    "antworten": ["Eine Methode, die den Wert einer privaten Variablen zurückgibt", "Eine Variable", "Ein Konstruktor", "Ein Datentyp"],
-    "richtigeAntwort": 0,
-    "schwierigkeit": "mittel"
-  },
-  {
-    "frage": "Was bedeutet 'final' vor einer Variablen?",
-    "antworten": ["Die Variable kann nicht geändert werden", "Die Variable ist privat", "Die Variable ist statisch", "Hat keine Bedeutung"],
-    "richtigeAntwort": 0,
-    "schwierigkeit": "mittel"
-  },
-  {
-    "frage": "Was ist der Unterschied zwischen == und equals()?",
-    "antworten": ["== vergleicht Referenzen, equals() vergleicht Werte", "Beide sind gleich", "== ist für primitive Typen", "equals() ist für primitive Typen"],
-    "richtigeAntwort": 0,
-    "schwierigkeit": "mittel"
-  },
-  {
-    "frage": "Was ist eine Exception in Java?",
-    "antworten": ["Ein Fehler", "Ein Datentyp", "Ein Kommentar", "Eine Methode"],
-    "richtigeAntwort": 0,
-    "schwierigkeit": "mittel"
-  },
-  {
-    "frage": "Wie kann man eine Exception werfen?",
-    "antworten": ["Mit dem Schlüsselwort 'throw'", "Mit dem Schlüsselwort 'catch'", "Mit dem Schlüsselwort 'try'", "Mit dem Schlüsselwort 'final'"],
-    "richtigeAntwort": 0,
-    "schwierigkeit": "mittel"
-  },
-  {
-    "frage": "Was ist der Zweck von 'synchronized' in Java?",
-    "antworten": ["Um den Zugriff auf einen Block von Code zu synchronisieren", "Um eine Methode zu deklarieren", "Um eine Variable zu erstellen", "Hat keine Bedeutung"],
-    "richtigeAntwort": 0,
-    "schwierigkeit": "mittel"
-  },
-  {
-    "frage": "Was ist ein Thread?",
-    "antworten": ["Ein leichtgewichtiger Prozess", "Ein Fehler", "Eine Methode", "Ein Datentyp"],
-    "richtigeAntwort": 0,
-    "schwierigkeit": "mittel"
-  },
-
-  {
-    "frage": "Was ist der Unterschied zwischen einer Klasse und einem Interface?",
-    "antworten": ["Eine Klasse kann instanziiert werden, ein Interface nicht", "Beide sind gleich", "Ein Interface kann instanziiert werden, eine Klasse nicht", "Hat keine Bedeutung"],
-    "richtigeAntwort": 0,
-    "schwierigkeit": "schwer"
-  },
-  {
-    "frage": "Was ist Dependency Injection?",
-    "antworten": ["Ein Entwurfsmuster zur Bereitstellung von Abhängigkeiten", "Ein Fehler", "Eine Methode", "Ein Datentyp"],
-    "richtigeAntwort": 0,
-    "schwierigkeit": "schwer"
-  },
-  {
-    "frage": "Was bedeutet 'volatile' in Java?",
-    "antworten": ["Die Variable kann von mehreren Threads geändert werden", "Die Variable ist privat", "Die Variable ist statisch", "Hat keine Bedeutung"],
-    "richtigeAntwort": 0,
-    "schwierigkeit": "schwer"
-  },
-  {
-    "frage": "Was ist eine gesperrte Methode?",
-    "antworten": ["Eine Methode, die von mehreren Threads nicht gleichzeitig ausgeführt werden kann", "Eine Methode, die keine Rückgabe hat", "Eine Methode, die eine Ausnahme behandelt", "Hat keine Bedeutung"],
-    "richtigeAntwort": 0,
-    "schwierigkeit": "schwer"
-  },
-  {
-    "frage": "Was ist ein Interface in Java?",
-    "antworten": ["Eine Sammlung abstrakter Methoden", "Ein Datentyp", "Eine Methode", "Ein Fehler"],
-    "richtigeAntwort": 0,
-    "schwierigkeit": "schwer"
-  },
-  {
-    "frage": "Was ist das Observer-Pattern?",
-    "antworten": ["Ein Entwurfsmuster zur Beobachtung von Änderungen", "Eine Methode", "Ein Datentyp", "Ein Fehler"],
-    "richtigeAntwort": 0,
-    "schwierigkeit": "schwer"
-  },
-  {
-    "frage": "Was ist der Unterschied zwischen 'throw' und 'throws'?",
-    "antworten": ["throw wirft eine Ausnahme, throws erklärt sie", "Beide sind gleich", "throw erklärt eine Ausnahme, throws wirft sie", "Hat keine Bedeutung"],
-    "richtigeAntwort": 0,
-    "schwierigkeit": "schwer"
-  },
-  {
-    "frage": "Was ist ein Singleton?",
-    "antworten": ["Ein Entwurfsmuster, um sicherzustellen, dass eine Klasse nur ein Objekt hat", "Ein Fehler", "Eine Methode", "Ein Datentyp"],
-    "richtigeAntwort": 0,
-    "schwierigkeit": "schwer"
-  },
-  {
-    "frage": "Was ist der Zweck von 'transient' in Java?",
-    "antworten": ["Um zu verhindern, dass ein Feld serialisiert wird", "Um eine Methode zu deklarieren", "Um eine Klasse zu erstellen", "Hat keine Bedeutung"],
-    "richtigeAntwort": 0,
-    "schwierigkeit": "schwer"
-  },
-  {
-    "frage": "Was ist eine private Methode?",
-    "antworten": ["Eine Methode, die nur innerhalb der Klasse aufgerufen werden kann", "Eine Methode, die global ist", "Eine Methode, die öffentlich ist", "Hat keine Bedeutung"],
-    "richtigeAntwort": 0,
-    "schwierigkeit": "schwer"
-  },
-  {
-    "frage": "Was ist ein Enum in Java?",
-    "antworten": ["Ein Datentyp für feste Werte", "Eine Methode", "Ein Fehler", "Ein Konstruktor"],
-    "richtigeAntwort": 0,
-    "schwierigkeit": "schwer"
-  },
-  {
-    "frage": "Was ist eine gesperrte Klasse?",
-    "antworten": ["Eine Klasse, die nicht erweitert werden kann", "Eine Methode", "Ein Datentyp", "Ein Fehler"],
-    "richtigeAntwort": 0,
-    "schwierigkeit": "schwer"
-  },
-  {
-    "frage": "Was ist der Zweck von 'assert' in Java?",
-    "antworten": ["Um Bedingungen zu überprüfen", "Um eine Methode zu deklarieren", "Um einen Fehler zu erzeugen", "Hat keine Bedeutung"],
-    "richtigeAntwort": 0,
-    "schwierigkeit": "schwer"
+    "richtigeAntwort": 0
   }
 ]
