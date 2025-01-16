@@ -25,7 +25,7 @@ public class startpageController {
     private void startGame(ActionEvent event) {
         try {
             // Lade die Gameplay-FXML-Datei
-            FXMLLoader loader = new FXMLLoader(getClass().getResource("/at/ac/quizmaker/startpage.fxml"));
+            FXMLLoader loader = new FXMLLoader(getClass().getResource("/at/ac/quizmaker/gameplay.fxml"));
             Parent root = loader.load();
 
             // Hole die aktuelle Stage und wechsle zur Gameplay-Szene
