@@ -1,5 +1,17 @@
+.root {
+    -fx-background-image: url("gameplay_Background.jpg");
+    -fx-background-size: cover; /* Scale the image to cover the entire scene */
+    -fx-background-repeat: no-repeat; /* Prevent tiling */
+}
+
+.label{
+    -fx-text-fill: white;
+}
+
 .option{
     -fx-background-color: #c5c5c5;
+    -fx-text-fill: black;
+    -fx-background-radius: 20px;
 }
 
 .rightAnswer{

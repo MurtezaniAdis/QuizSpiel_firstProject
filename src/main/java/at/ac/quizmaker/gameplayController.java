@@ -87,7 +87,7 @@ public class gameplayController {
     private int points = 0;
 
     public void initialize(){
-        goToResultpage.setVisible(false);
+        goToResultpage.setVisible(true);
 
         questions = loadQuestions();
 
@@ -135,11 +135,12 @@ public class gameplayController {
         Frage frage = questions.get(count);
         questionTitle.setText((count + 1) + ". " + frage.getTitel());
         questionText.setText(frage.getFrage());
-        optionA.setText("A . " + frage.getAntworten()[0]);
-        optionB.setText("B . " + frage.getAntworten()[1]);
-        optionC.setText("C . " + frage.getAntworten()[2]);
-        optionD.setText("D . " + frage.getAntworten()[3]);
+        optionA.setText(frage.getAntworten()[0]);
+        optionB.setText(frage.getAntworten()[1]);
+        optionC.setText(frage.getAntworten()[2]);
+        optionD.setText(frage.getAntworten()[3]);
         rightAnswer = frage.getAntworten()[frage.getRichtigeAntwort()];
+        System.out.println((count + 1) + " "+ rightAnswer);
         count++;
         }
     }
@@ -152,10 +153,13 @@ public class gameplayController {
         optionB.setOnMouseClicked(null);
         optionC.setOnMouseClicked(null);
         optionD.setOnMouseClicked(null);
+        System.out.println(chosenAnswer.getText());
+        System.out.println(rightAnswer);
         if (chosenAnswer.getText().equals(rightAnswer)) {
             points += 1000;
             chosenAnswer.getStyleClass().clear();
             chosenAnswer.getStyleClass().add("rightAnswer");
+            System.out.println("Du hast richtig beantwortet");
         }
         else{
             chosenAnswer.getStyleClass().clear();
