@@ -5,20 +5,26 @@
 }
 
 .label{
-    -fx-text-fill: white;
+    -fx-text-fill: yellow;
 }
 
 .option{
-    -fx-background-color: #c5c5c5;
-    -fx-text-fill: black;
+    -fx-background-color: yellow;
     -fx-background-radius: 20px;
 }
 
 .rightAnswer{
     -fx-background-color: #5ee153;
+    -fx-background-radius: 20px;
 }
 
 .wrongAnswer{
     -fx-background-color: #e63a3a;
+    -fx-background-radius: 20px;
 }
 
+.goToResultpage{
+    -fx-background-color: yellow;
+    -fx-text-fill: black;
+    -fx-background-radius: 10px;
+}
