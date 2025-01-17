@@ -6,61 +6,79 @@
 <?import javafx.scene.layout.VBox?>
 <?import javafx.scene.text.Font?>
 
-<HBox stylesheets="@gameplay.css" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="at.ac.quizmaker.gameplayController">
-    <VBox id="question" alignment="CENTER" prefHeight="600.0" prefWidth="600.0" spacing="20.0">
+<HBox prefHeight="720.0" prefWidth="1280.0" stylesheets="@gameplay.css" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="at.ac.quizmaker.gameplayController">
+    <VBox id="question" alignment="CENTER" prefHeight="720.0" prefWidth="900.0" spacing="20.0">
         <padding>
             <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
         </padding>
-        <Label fx:id="questionTitle" text="Obst">
+        <Label fx:id="questionTitle" prefHeight="30.0" prefWidth="821.0" text="Obst">
           <font>
-              <Font size="20.0" />
+              <Font size="36.0" />
           </font>
         </Label>
-        <Label fx:id="questionText" text="Welche Farbe hat Apfel?" />
-        <VBox prefHeight="200.0" prefWidth="100.0">
-            <HBox fx:id="hBoxAB" prefHeight="100.0" prefWidth="200.0" spacing="20.0">
+        <Label fx:id="questionText" prefHeight="17.0" prefWidth="818.0" text="Welche Farbe hat Apfel?">
+         <font>
+            <Font size="18.0" />
+         </font></Label>
+        <VBox prefHeight="290.0" prefWidth="860.0">
+            <HBox fx:id="hBoxAB" prefHeight="140.0" prefWidth="839.0" spacing="40.0">
                 <opaqueInsets>
                     <Insets />
                 </opaqueInsets>
                 <padding>
-                    <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+                    <Insets bottom="10.0" left="90.0" right="10.0" top="20.0" />
                 </padding>
                 <VBox.margin>
                     <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
                 </VBox.margin>
-            <Label fx:id="optionA" maxHeight="60.0" maxWidth="250.0" onMouseClicked="#checkAnswer" prefHeight="60.0" prefWidth="250.0" styleClass="option" text="Gelb">
+            <Label fx:id="optionA" maxHeight="90.0" maxWidth="310.0" onMouseClicked="#checkAnswer" prefHeight="90.0" prefWidth="310.0" styleClass="option" text="Gelb">
                <padding>
                   <Insets left="20.0" />
                </padding>
+               <font>
+                  <Font size="18.0" />
+               </font>
             </Label>
-            <Label fx:id="optionB" maxHeight="60.0" maxWidth="250.0" onMouseClicked="#checkAnswer" prefHeight="60.0" prefWidth="250.0" styleClass="option" text="Rot">
+            <Label fx:id="optionB" maxHeight="90.0" maxWidth="310.0" onMouseClicked="#checkAnswer" prefHeight="90.0" prefWidth="310.0" styleClass="option" text="Rot">
                <padding>
                   <Insets left="20.0" />
                </padding>
+               <font>
+                  <Font size="18.0" />
+               </font>
             </Label>
             </HBox>
-            <HBox fx:id="hBoxCD" prefHeight="100.0" prefWidth="200.0" spacing="20.0">
+            <HBox fx:id="hBoxCD" prefHeight="140.0" prefWidth="839.0" spacing="40.0">
                 <VBox.margin>
                     <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
                 </VBox.margin>
                 <padding>
-                    <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+                    <Insets bottom="10.0" left="90.0" right="10.0" top="20.0" />
                 </padding>
             <children>
-               <Label fx:id="optionC" maxHeight="60.0" maxWidth="250.0" onMouseClicked="#checkAnswer" prefHeight="60.0" prefWidth="250.0" styleClass="option" text="Grün">
+               <Label fx:id="optionC" maxHeight="90.0" maxWidth="310.0" onMouseClicked="#checkAnswer" prefHeight="90.0" prefWidth="310.0" styleClass="option" text="Grün">
                   <padding>
                      <Insets left="20.0" />
                   </padding>
+                  <font>
+                     <Font size="18.0" />
+                  </font>
                </Label>
-               <Label fx:id="optionD" maxHeight="60.0" maxWidth="250.0" onMouseClicked="#checkAnswer" prefHeight="60.0" prefWidth="250.0" styleClass="option" text="Blau">
+               <Label fx:id="optionD" maxHeight="90.0" maxWidth="310.0" onMouseClicked="#checkAnswer" prefHeight="90.0" prefWidth="310.0" styleClass="option" text="Blau">
                   <padding>
                      <Insets left="20.0" />
                   </padding>
+                  <font>
+                     <Font size="18.0" />
+                  </font>
                </Label>
             </children>
             </HBox>
         </VBox>
-      <Label fx:id="goToResultpage" onMouseClicked="#goToResultpage" text="Go To Resultpage" />
+      <Label fx:id="goToResultpage" onMouseClicked="#goToResultpage" text="Go To Resultpage">
+         <font>
+            <Font size="18.0" />
+         </font></Label>
     </VBox>
-    <VBox id="list" prefHeight="600.0" prefWidth="200.0" />
+    <VBox id="list" prefHeight="720.0" prefWidth="380.0" />
 </HBox>

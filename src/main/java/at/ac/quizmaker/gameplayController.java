@@ -91,21 +91,13 @@ public class gameplayController {
 
         questions = loadQuestions();
 
-        for (Frage temfrage : questions) {
-            System.out.println(temfrage.getFrage());
-        }
-
         loadQuestionOnDisplay();
-
-
     }
 
     private List<Frage> loadQuestions() {
-        System.out.println("Loading questions...");
         Gson gson = new Gson();
         try (InputStream inputStream = JsonReader.class.getClassLoader().getResourceAsStream("questions.json")) {
             if (inputStream == null) {
-                System.err.println("Datei nicht gefunden!");
                 return null;
             }
             InputStreamReader reader = new InputStreamReader(inputStream);
@@ -119,7 +111,6 @@ public class gameplayController {
 
     private void loadQuestionOnDisplay(){
         if(count >= questions.size()){
-            System.out.println(points);
             goToResultpage.setVisible(true);
         }
         else
@@ -142,12 +133,12 @@ public class gameplayController {
 
 
         Frage frage = questions.get(count);
-        questionTitle.setText(frage.getTitel());
+        questionTitle.setText((count + 1) + ". " + frage.getTitel());
         questionText.setText(frage.getFrage());
-        optionA.setText(frage.getAntworten()[0]);
-        optionB.setText(frage.getAntworten()[1]);
-        optionC.setText(frage.getAntworten()[2]);
-        optionD.setText(frage.getAntworten()[3]);
+        optionA.setText("A . " + frage.getAntworten()[0]);
+        optionB.setText("B . " + frage.getAntworten()[1]);
+        optionC.setText("C . " + frage.getAntworten()[2]);
+        optionD.setText("D . " + frage.getAntworten()[3]);
         rightAnswer = frage.getAntworten()[frage.getRichtigeAntwort()];
         count++;
         }
@@ -162,13 +153,11 @@ public class gameplayController {
         optionC.setOnMouseClicked(null);
         optionD.setOnMouseClicked(null);
         if (chosenAnswer.getText().equals(rightAnswer)) {
-            System.out.println("Its right answer");
             points += 1000;
             chosenAnswer.getStyleClass().clear();
             chosenAnswer.getStyleClass().add("rightAnswer");
         }
         else{
-            System.out.println("Its wrong answer");
             chosenAnswer.getStyleClass().clear();
             chosenAnswer.getStyleClass().add("wrongAnswer");
             if (optionA.getText().equals(rightAnswer)) {
@@ -206,24 +195,3 @@ public class gameplayController {
         stage.setScene(scene);
     }
 }
-/*
-EXAMPLE CODE FORM CHATGPT TO PASS THE POINTS FROM gameplayController to resultpageController
-public class gameplayController {
-
-    //test
-    private int points = 1000;
-
-    public void goToResultpage(ActionEvent actionEvent) throws IOException {
-        FXMLLoader fxmlLoader = new FXMLLoader(getClass().getResource("resultpage.fxml"));
-        Scene scene = new Scene(fxmlLoader.load());
-
-        // Access the resultpageController to pass the points
-        resultpageController controller = fxmlLoader.getController();
-        controller.displayResult(points); // Pass the points dynamically
-
-        // Switch to the result page
-        Stage stage = (Stage) ((Node) actionEvent.getSource()).getScene().getWindow();
-        stage.setTitle("Resultpage");
-        stage.setScene(scene);
-    }
- */
