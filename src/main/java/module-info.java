@@ -3,10 +3,10 @@ module at.ac.quizmaker {
     requires javafx.fxml;
     requires java.desktop;
     requires com.google.gson;
+    opens at.ac.quizmaker to com.google.gson, javafx.fxml;
     requires org.json;
 
 
-    opens at.ac.quizmaker to javafx.fxml;
     exports at.ac.quizmaker;
     exports controllers;
     opens controllers to javafx.fxml;

@@ -2,7 +2,7 @@
     {
         "frage": "Was ist der Datentyp für ganze Zahlen in Java?",
         "titel": "Java",
-        "richtigeAntwort": 1,
+        "richtigeAntwort": 0,
         "antworten": [
             "int",
             "float",
@@ -11,36 +11,58 @@
         ]
     },
     {
-        "frage": "Was ist die Hauptstadt von Kanada?",
-        "titel": "Geographie",
-        "richtigeAntwort": 2,
+        "frage": "Was ist der Standardwert für eine int-Variable in Java?",
+        "titel": "Varibale",
+        "richtigeAntwort": 0,
         "antworten": [
-            "Toronto",
-            "Ottawa",
-            "Vancouver",
-            "Montreal"
+            "0",
+            "1",
+            "null",
+            "unbestimmt"
         ]
     },
     {
-        "frage": "Wieviel ist 12*8?",
-        "titel": "Rechnen",
-        "richtigeAntwort": 4,
+        "frage": "Wie nennt man die Methode, die beim Start eines Java-Programms ausgeführt wird?",
+        "titel": "Start",
+        "richtigeAntwort": 0,
         "antworten": [
-            "106",
-            "85",
-            "109",
-            "96"
+            "main()",
+            "init()",
+            "start()",
+            "run()"
         ]
     },
     {
-        "frage": "Welche Farbe hat ein Apfel?",
-        "titel": "Obst",
+        "frage": "Welches Schlüsselwort wird verwendet, um eine Klasse zu erstellen?",
+        "titel": "Schlüsselwort",
+        "richtigeAntwort": 0,
+        "antworten": [
+            "class",
+            "create",
+            "define",
+            "new"
+        ]
+    },
+    {
+        "frage": "Was ist eine Methode in Java?",
+        "titel": "Methode",
+        "richtigeAntwort": 0,
+        "antworten": [
+            "Ein Block von Code",
+            "Eine Variable",
+            "Ein Datentyp",
+            "Ein Kommentar"
+        ]
+    },
+    {
+        "frage": "Wer ist jetzt in Cmapus?",
+        "titel": "Campus",
         "richtigeAntwort": 1,
         "antworten": [
-            "rot",
-            "blau",
-            "gelb",
-            "orange"
+            "Cristina",
+            "Maisam",
+            "Adis",
+            "Osman"
         ]
     }
 ]

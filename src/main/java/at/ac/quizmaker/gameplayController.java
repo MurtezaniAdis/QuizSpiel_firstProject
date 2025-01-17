@@ -1,6 +1,7 @@
 package at.ac.quizmaker;
 
 import com.google.gson.reflect.TypeToken;
+import com.google.gson.stream.JsonReader;
 import javafx.animation.PauseTransition;
 import javafx.fxml.FXML;
 import javafx.fxml.FXMLLoader;
@@ -84,26 +85,34 @@ public class gameplayController {
     List<Frage> questions = new ArrayList<>();
 
     public void initialize(){
-        Frage frage = new Frage("Hauptstadtwissen", "Was ist die Hauptstadt von Kanada?", new String[]{"Toronto", "Ottawa", "Vancouver", "Montreal"}, 1);
-        questions.add(frage);
-        frage = new Frage("Mathematisches Rätsel", "Wie viel ist 12×8?", new String[]{"80", "96", "108", "88"}, 1);
-        questions.add(frage);
-        frage = new Frage("Technik & Erfindungen", "Wer gilt als Erfinder des Telefons?", new String[]{"Nikola Tesla", "Alexander Graham Bell", "Thomas Edison", "Montreal"}, 1);
-        questions.add(frage);
-        frage = new Frage("Biologie & Natur", "Welches Säugetier kann als einziges fliegen?", new String[]{"Fledermaus", "Flughörnchen", "Kolibri", "Känguru"}, 0);
-        questions.add(frage);
-        frage = new Frage("Film & Popkultur", "In welchem Jahr wurde der erste „Harry Potter“-Film veröffentlicht?", new String[]{"1999", "2001", "2003", "2005"}, 1);
-        questions.add(frage);
+        goToResultpage.setVisible(false);
+
+        questions = loadQuestions();
 
         for (Frage temfrage : questions) {
             System.out.println(temfrage.getFrage());
         }
 
-        goToResultpage.setVisible(false);
-
         loadQuestionOnDisplay();
 
 
+    }
+
+    private List<Frage> loadQuestions() {
+        System.out.println("Loading questions...");
+        Gson gson = new Gson();
+        try (InputStream inputStream = JsonReader.class.getClassLoader().getResourceAsStream("questions.json")) {
+            if (inputStream == null) {
+                System.err.println("Datei nicht gefunden!");
+                return null;
+            }
+            InputStreamReader reader = new InputStreamReader(inputStream);
+            Type listType = new TypeToken<List<Frage>>(){}.getType();
+            return gson.fromJson(reader, listType);
+        } catch (Exception e) {
+            e.printStackTrace();
+            return null;
+        }
     }
 
     private void loadQuestionOnDisplay(){
