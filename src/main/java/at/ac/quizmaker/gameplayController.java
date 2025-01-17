@@ -84,6 +84,8 @@ public class gameplayController {
 
     List<Frage> questions = new ArrayList<>();
 
+    private int points = 0;
+
     public void initialize(){
         goToResultpage.setVisible(false);
 
@@ -117,6 +119,7 @@ public class gameplayController {
 
     private void loadQuestionOnDisplay(){
         if(count >= questions.size()){
+            System.out.println(points);
             goToResultpage.setVisible(true);
         }
         else
@@ -160,6 +163,7 @@ public class gameplayController {
         optionD.setOnMouseClicked(null);
         if (chosenAnswer.getText().equals(rightAnswer)) {
             System.out.println("Its right answer");
+            points += 1000;
             chosenAnswer.getStyleClass().clear();
             chosenAnswer.getStyleClass().add("rightAnswer");
         }
@@ -193,8 +197,13 @@ public class gameplayController {
     public void goToResultpage(MouseEvent actionEvent) throws IOException {
         FXMLLoader fxmlLoader = new FXMLLoader(getClass().getResource("resultpage.fxml"));
         Stage stage = (Stage)((Node)actionEvent.getSource()).getScene().getWindow();
+        Scene scene = new Scene(fxmlLoader.load());
+
+        resultpageController controller = fxmlLoader.getController();
+        controller.displayResult(points);
+
         stage.setTitle("Resultpage");
-        stage.setScene(new Scene(fxmlLoader.load()));
+        stage.setScene(scene);
     }
 }
 /*
@@ -203,14 +212,6 @@ public class gameplayController {
 
     //test
     private int points = 1000;
-
-    @FXML
-    private Label welcomeText;
-
-    @FXML
-    protected void onHelloButtonClick() {
-        welcomeText.setText("Wer wird Millionär?");
-    }
 
     public void goToResultpage(ActionEvent actionEvent) throws IOException {
         FXMLLoader fxmlLoader = new FXMLLoader(getClass().getResource("resultpage.fxml"));

@@ -1,68 +1,62 @@
 [
-    {
-        "frage": "Was ist der Datentyp für ganze Zahlen in Java?",
-        "titel": "Java",
-        "richtigeAntwort": 0,
-        "antworten": [
-            "int",
-            "float",
-            "string",
-            "boolean"
-        ]
-    },
-    {
-        "frage": "Was ist der Standardwert für eine int-Variable in Java?",
-        "titel": "Varibale",
-        "richtigeAntwort": 0,
-        "antworten": [
-            "0",
-            "1",
-            "null",
-            "unbestimmt"
-        ]
-    },
-    {
-        "frage": "Wie nennt man die Methode, die beim Start eines Java-Programms ausgeführt wird?",
-        "titel": "Start",
-        "richtigeAntwort": 0,
-        "antworten": [
-            "main()",
-            "init()",
-            "start()",
-            "run()"
-        ]
-    },
-    {
-        "frage": "Welches Schlüsselwort wird verwendet, um eine Klasse zu erstellen?",
-        "titel": "Schlüsselwort",
-        "richtigeAntwort": 0,
-        "antworten": [
-            "class",
-            "create",
-            "define",
-            "new"
-        ]
-    },
-    {
-        "frage": "Was ist eine Methode in Java?",
-        "titel": "Methode",
-        "richtigeAntwort": 0,
-        "antworten": [
-            "Ein Block von Code",
-            "Eine Variable",
-            "Ein Datentyp",
-            "Ein Kommentar"
-        ]
-    },
-    {
-        "frage": "Wer ist jetzt in Cmapus?",
-        "titel": "Campus",
-        "richtigeAntwort": 1,
-        "antworten": [
-            "Cristina",
-            "Maisam",
-            "Adis",
-            "Osman"
-        ]
-    }
+  {
+    "frage": "Was ist der Datentyp für ganze Zahlen in Java?",
+    "titel": "Java",
+    "richtigeAntwort": 0,
+    "antworten": ["int", "float", "string", "boolean"]
+  },
+  {
+    "frage": "Welches HTML-Tag wird für eine Überschrift der Stufe 1 verwendet?",
+    "titel": "HTML",
+    "richtigeAntwort": 0,
+    "antworten": ["<h1>", "<p>", "<div>", "<title>"]
+  },
+  {
+    "frage": "Welches Schlüsselwort wird in Java für die Vererbung genutzt?",
+    "titel": "Java",
+    "richtigeAntwort": 2,
+    "antworten": ["interface", "implements", "extends", "inherits"]
+  },
+  {
+    "frage": "Wie kann man in Python eine Liste erstellen?",
+    "titel": "Python",
+    "richtigeAntwort": 1,
+    "antworten": ["list()", "[]", "{}","()"]
+  },
+  {
+    "frage": "Welches Protokoll wird für sichere Webseiten verwendet?",
+    "titel": "Netzwerke",
+    "richtigeAntwort": 2,
+    "antworten": ["HTTP", "FTP", "HTTPS", "SSH"]
+  },
+  {
+    "frage": "Wie beginnt eine Funktion in JavaScript?",
+    "titel": "JavaScript",
+    "richtigeAntwort": 1,
+    "antworten": ["def myFunction()", "function myFunction()", "void myFunction()", "fn myFunction()"]
+  },
+  {
+    "frage": "Welche Datenstruktur verwendet das LIFO-Prinzip?",
+    "titel": "Datenstrukturen",
+    "richtigeAntwort": 0,
+    "antworten": ["Stack", "Queue", "Array", "Linked List"]
+  },
+  {
+    "frage": "Welcher Algorithmus wird oft für die kürzesten Wege in Graphen verwendet?",
+    "titel": "Algorithmen",
+    "richtigeAntwort": 1,
+    "antworten": ["Quicksort", "Dijkstra", "Bubble Sort", "Merge Sort"]
+  },
+  {
+    "frage": "Welches Symbol wird in CSS für ID-Selektoren verwendet?",
+    "titel": "CSS",
+    "richtigeAntwort": 2,
+    "antworten": [".", ",", "#", "!"]
+  },
+  {
+    "frage": "Was bedeutet 'OOP' in der Programmierung?",
+    "titel": "Programmierung",
+    "richtigeAntwort": 3,
+    "antworten": ["Online Open Project", "Optimized Object Processing", "Operational Output Processing", "Object-Oriented Programming"]
+  }
 ]
