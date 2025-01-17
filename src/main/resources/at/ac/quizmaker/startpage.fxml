@@ -1,24 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?import javafx.geometry.*?>
-<?import javafx.scene.control.*?>
-<?import javafx.scene.layout.*?>
-<?import javafx.scene.text.*?>
 
-<BorderPane xmlns:fx="http://javafx.com/fxml" fx:controller="controllers.startpageController">
-    <!-- Titelbereich -->
-    <top>
-        <VBox alignment="CENTER" spacing="10" BorderPane.alignment="CENTER">
-            <Label text="Wer wird Millionär?" style="-fx-font-size: 36px; -fx-font-weight: bold; -fx-text-fill: black;" />
-            <Label text="Das ultimative Quizspiel" style="-fx-font-size: 18px; -fx-text-fill: gray;" />
-        </VBox>
-    </top>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.VBox?>
 
-    <!-- Hauptmenü -->
-    <center>
-        <VBox alignment="CENTER" spacing="20" BorderPane.alignment="CENTER">
-            <Button text="Spiel starten" fx:id="btnStart" styleClass="menu-button" onAction="#startGame" prefHeight="50" prefWidth="200" />
-            <Button text="Fragen hinzufügen" fx:id="btnAddQuestion" styleClass="menu-button" onAction="#addQuestion" prefHeight="50" prefWidth="200" />
-            <Button text="Beenden" fx:id="btnExit" styleClass="menu-button" onAction="#exitGame" prefHeight="50" prefWidth="200" />
+<BorderPane prefHeight="720.0" prefWidth="1280.0" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/23.0.1" fx:controller="controllers.startpageController">
+   <left>
+        <VBox alignment="CENTER" prefHeight="720.0" prefWidth="1280.0" spacing="10" BorderPane.alignment="CENTER">
+            <Label style="-fx-font-size: 36px; -fx-font-weight: bold; -fx-text-fill: black;" text="Wer wird Millionär?" />
+            <Label style="-fx-font-size: 18px; -fx-text-fill: gray;" text="Das ultimative Quizspiel" />
+           <VBox alignment="CENTER" spacing="20">
+               <Button fx:id="btnStart" onAction="#startGame" prefHeight="50" prefWidth="200" styleClass="menu-button" text="Spiel starten" />
+               <Button fx:id="btnAddQuestion" onAction="#addQuestion" prefHeight="50" prefWidth="200" styleClass="menu-button" text="Fragen hinzufügen" />
+               <Button fx:id="btnExit" onAction="#exitGame" prefHeight="50" prefWidth="200" styleClass="menu-button" text="Beenden" />
+           </VBox>
         </VBox>
-    </center>
+   </left>
 </BorderPane>
