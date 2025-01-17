@@ -24,9 +24,9 @@ public class resultpageController {
         String message;
 
         // Determine the message based on the points
-        if (points == 1000) {
+        if (points == 10000) {
             message = "YOU WIN";
-        } else if (points >= 600) {
+        } else if (points >= 6000 && points <1000) {
             message = "NOT BAD";
         } else {
             message = "YOU LOSE";
