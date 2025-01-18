@@ -36,9 +36,9 @@ public class startpageController {
             e.printStackTrace();
 
             // Fehlerdialog anzeigen
-            Alert alert = new Alert(Alert.AlertType.ERROR, "Die Gameplay-Seite konnte nicht geladen werden.", ButtonType.OK);
-            alert.setTitle("Fehler");
-            alert.setHeaderText("Ladefehler");
+            Alert alert = new Alert(Alert.AlertType.ERROR, "The gameplay page could not be loaded.", ButtonType.OK);
+            alert.setTitle("error");
+            alert.setHeaderText("Loading error");
             alert.showAndWait();
         }
     }
@@ -50,46 +50,46 @@ public class startpageController {
             String passwort = "abc"; // Das vordefinierte Passwort
 
             TextInputDialog passwortDialog = new TextInputDialog();
-            passwortDialog.setHeaderText("Gib das Passwort ein:");
+            passwortDialog.setHeaderText("Enter password:");
             Optional<String> enteredPassword = passwortDialog.showAndWait();
 
             // Überprüfen, ob das eingegebene Passwort korrekt ist
             if (enteredPassword.isEmpty() || !enteredPassword.get().equals(passwort)) {
-                showErrorDialog("Falsches Passwort. Du hast nicht die Berechtigung, eine neue Frage hinzuzufügen.");
+                showErrorDialog("Wrong password. No authorization to add new questions");
                 return; // Beende die Methode, wenn das Passwort falsch ist
             }
 
             // Titelabfrage für die Frage
             TextInputDialog titelDialog = new TextInputDialog();
-            titelDialog.setHeaderText("Gib ein Titel ein:");
+            titelDialog.setHeaderText("Enter topic/category:");
             Optional<String> titel = titelDialog.showAndWait();
 
             // Eingabefelder für die Frage und Antworten erstellen
             TextInputDialog questionDialog = new TextInputDialog();
-            questionDialog.setTitle("Neue Frage hinzufügen");
-            questionDialog.setHeaderText("Frage eingeben:");
+            questionDialog.setTitle("New Question");
+            questionDialog.setHeaderText("Enter question:");
             Optional<String> question = questionDialog.showAndWait();
 
             if (!question.isPresent()) return;
 
             TextInputDialog answer1Dialog = new TextInputDialog();
-            answer1Dialog.setHeaderText("Antwort 1 eingeben:");
+            answer1Dialog.setHeaderText("Possible answer 1:");
             Optional<String> answer1 = answer1Dialog.showAndWait();
 
             TextInputDialog answer2Dialog = new TextInputDialog();
-            answer2Dialog.setHeaderText("Antwort 2 eingeben:");
+            answer2Dialog.setHeaderText("Possible answer 2:");
             Optional<String> answer2 = answer2Dialog.showAndWait();
 
             TextInputDialog answer3Dialog = new TextInputDialog();
-            answer3Dialog.setHeaderText("Antwort 3 eingeben:");
+            answer3Dialog.setHeaderText("Possible answer 3:");
             Optional<String> answer3 = answer3Dialog.showAndWait();
 
             TextInputDialog answer4Dialog = new TextInputDialog();
-            answer4Dialog.setHeaderText("Antwort 4 eingeben:");
+            answer4Dialog.setHeaderText("Possible answer 4:");
             Optional<String> answer4 = answer4Dialog.showAndWait();
 
             TextInputDialog correctAnswerDialog = new TextInputDialog();
-            correctAnswerDialog.setHeaderText("Nummer der richtigen Antwort (1-4) eingeben:");
+            correctAnswerDialog.setHeaderText("Which answer is the correct one:");
             Optional<String> correctAnswer = correctAnswerDialog.showAndWait();
 
             if (question.isPresent() && answer1.isPresent() && answer2.isPresent() && answer3.isPresent() &&
@@ -104,7 +104,7 @@ public class startpageController {
             }
         } catch (Exception e) {
             e.printStackTrace();
-            showErrorDialog("Fehler beim Hinzufügen der Frage.");
+            showErrorDialog("Error when adding the question.");
         }
     }
 
@@ -137,10 +137,10 @@ public class startpageController {
                 file.write(questionsArray.toString(4)); // Formatierter JSON-Output
             }
 
-            showInfoDialog("Frage erfolgreich hinzugefügt!");
+            showInfoDialog("Question added succesfully!");
         } catch (IOException e) {
             e.printStackTrace();
-            showErrorDialog("Fehler beim Speichern der Frage.");
+            showErrorDialog("Error when saving the question.");
         }
     }
 
@@ -153,7 +153,7 @@ public class startpageController {
 
     private void showErrorDialog(String message) {
         Alert alert = new Alert(Alert.AlertType.ERROR, message, ButtonType.OK);
-        alert.setTitle("Fehler");
+        alert.setTitle("Error");
         alert.setHeaderText(null);
         alert.showAndWait();
     }

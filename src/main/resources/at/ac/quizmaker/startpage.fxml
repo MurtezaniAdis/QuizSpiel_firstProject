@@ -8,12 +8,12 @@
 
 <HBox prefHeight="720.0" prefWidth="1280.0" stylesheets="@startpage.css" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controllers.startpageController">
     <VBox alignment="CENTER" prefHeight="720.0" prefWidth="1280.0" spacing="10" BorderPane.alignment="CENTER">
-        <Label style="-fx-font-size: 36px; -fx-font-weight: bold;" text="Wer wird Millionär?" />
-        <Label style="-fx-font-size: 18px;" text="Das ultimative Quizspiel" />
+        <Label style="-fx-font-size: 36px; -fx-font-weight: bold;" text="The Millionaire Challenge" />
+        <Label style="-fx-font-size: 18px;" text="The ultimate quiz" />
         <VBox alignment="CENTER" spacing="20">
-            <Button onAction="#startGame" prefHeight="65.0" prefWidth="230.0" styleClass="option" text="Spiel starten" />
-            <Button onAction="#addQuestion" prefHeight="65.0" prefWidth="230.0" styleClass="option" text="Fragen hinzufügen" />
-            <Button onAction="#exitGame" prefHeight="65.0" prefWidth="230.0" styleClass="option" text="Beenden" />
+            <Button onAction="#startGame" prefHeight="65.0" prefWidth="230.0" styleClass="option" text="Start game" />
+            <Button onAction="#addQuestion" prefHeight="65.0" prefWidth="230.0" styleClass="option" text="Add questions" />
+            <Button onAction="#exitGame" prefHeight="65.0" prefWidth="230.0" styleClass="option" text="End game" />
         </VBox>
     </VBox>
 </HBox>

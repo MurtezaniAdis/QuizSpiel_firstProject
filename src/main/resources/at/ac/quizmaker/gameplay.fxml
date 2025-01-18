@@ -13,7 +13,7 @@
         </padding>
       <HBox spacing="40.0">
          <children>
-            <Label fx:id="changeQuestion" alignment="CENTER" prefHeight="40.0" prefWidth="120.0" styleClass="joker" text="Frage tauschen">
+            <Label fx:id="changeQuestion" alignment="CENTER" prefHeight="40.0" prefWidth="120.0" styleClass="joker" text="Change question">
                <font>
                   <Font name="System Bold" size="14.0" />
                </font>

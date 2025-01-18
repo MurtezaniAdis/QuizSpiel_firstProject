@@ -1,6 +1,6 @@
 [
     {
-        "frage": "Was ist der Datentyp für ganze Zahlen in Java?",
+        "frage": "What is the data type for whole numbers in Java?",
         "titel": "Java",
         "richtigeAntwort": 0,
         "antworten": [
@@ -11,7 +11,7 @@
         ]
     },
     {
-        "frage": "Welches HTML-Tag wird für eine Überschrift der Stufe 1 verwendet?",
+        "frage": "Which HTML tag is used for a level 1 heading?",
         "titel": "HTML",
         "richtigeAntwort": 0,
         "antworten": [
@@ -22,7 +22,7 @@
         ]
     },
     {
-        "frage": "Welches Schlüsselwort wird in Java für die Vererbung genutzt?",
+        "frage": "Which keyword is used in Java for inheritance?",
         "titel": "Java",
         "richtigeAntwort": 2,
         "antworten": [
@@ -33,7 +33,7 @@
         ]
     },
     {
-        "frage": "Wie kann man in Python eine Liste erstellen?",
+        "frage": "How can you create a list in Python?",
         "titel": "Python",
         "richtigeAntwort": 1,
         "antworten": [
@@ -44,8 +44,8 @@
         ]
     },
     {
-        "frage": "Welches Protokoll wird für sichere Webseiten verwendet?",
-        "titel": "Netzwerke",
+        "frage": "Which protocol is used for secure websites?",
+        "titel": "Networks",
         "richtigeAntwort": 2,
         "antworten": [
             "HTTP",
@@ -55,7 +55,7 @@
         ]
     },
     {
-        "frage": "Wie beginnt eine Funktion in JavaScript?",
+        "frage": "How does a function start in JavaScript?",
         "titel": "JavaScript",
         "richtigeAntwort": 1,
         "antworten": [
@@ -66,8 +66,8 @@
         ]
     },
     {
-        "frage": "Welche Datenstruktur verwendet das LIFO-Prinzip?",
-        "titel": "Datenstrukturen",
+        "frage": "Which data structure uses the LIFO principle?",
+        "titel": "Data Structures",
         "richtigeAntwort": 0,
         "antworten": [
             "Stack",
@@ -77,8 +77,8 @@
         ]
     },
     {
-        "frage": "Welcher Algorithmus wird oft für die kürzesten Wege in Graphen verwendet?",
-        "titel": "Algorithmen",
+        "frage": "Which algorithm is commonly used for shortest paths in graphs?",
+        "titel": "Algorithms",
         "richtigeAntwort": 1,
         "antworten": [
             "Quicksort",
@@ -88,7 +88,7 @@
         ]
     },
     {
-        "frage": "Welches Symbol wird in CSS für ID-Selektoren verwendet?",
+        "frage": "Which symbol is used in CSS for ID selectors?",
         "titel": "CSS",
         "richtigeAntwort": 2,
         "antworten": [
@@ -99,8 +99,8 @@
         ]
     },
     {
-        "frage": "Was bedeutet 'OOP' in der Programmierung?",
-        "titel": "Programmierung",
+        "frage": "What does 'OOP' mean in programming?",
+        "titel": "Programming",
         "richtigeAntwort": 3,
         "antworten": [
             "Online Open Project",
@@ -110,25 +110,25 @@
         ]
     },
     {
-        "frage": "In welchem Kontinent befindet sich der Staat Nepal?",
-        "titel": "Kontinent",
+        "frage": "On which continent is Nepal located?",
+        "titel": "Continent",
         "richtigeAntwort": 3,
         "antworten": [
-            "Amerika",
-            "Europa",
-            "Afrika",
-            "Asien"
+            "America",
+            "Europe",
+            "Africa",
+            "Asia"
         ]
     },
     {
-        "frage": "Was ist 3+3?",
-        "titel": "rechnen",
-        "richtigeAntwort": 2,
+        "frage": "What is 3+3?",
+        "titel": "Maths",
+        "richtigeAntwort": 0,
         "antworten": [
+            "6",
+            "4",
             "3",
-            "7",
-            "9",
-            "4"
+            "7"
         ]
     }
 ]
