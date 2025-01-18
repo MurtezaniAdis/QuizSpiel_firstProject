@@ -1,0 +1,5 @@
+.root {
+    -fx-background-image: url("startpage.jpg");
+    -fx-background-size: cover; /* Scale the image to cover the entire scene */
+    -fx-background-repeat: no-repeat; /* Prevent tiling */
+}
