@@ -8,18 +8,27 @@
     -fx-text-fill: yellow;
 }
 
+.joker{
+    -fx-background-color: yellow;
+    -fx-text-fill: black;
+    -fx-background-radius: 10px;
+}
+
 .option{
     -fx-background-color: yellow;
+    -fx-text-fill: black;
     -fx-background-radius: 20px;
 }
 
 .rightAnswer{
     -fx-background-color: #5ee153;
+    -fx-text-fill: black;
     -fx-background-radius: 20px;
 }
 
 .wrongAnswer{
     -fx-background-color: #e63a3a;
+    -fx-text-fill: black;
     -fx-background-radius: 20px;
 }
 
@@ -28,3 +37,4 @@
     -fx-text-fill: black;
     -fx-background-radius: 10px;
 }
+
