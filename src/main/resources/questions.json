@@ -119,5 +119,16 @@
             "Afrika",
             "Asien"
         ]
+    },
+    {
+        "frage": "Was ist 3+3?",
+        "titel": "rechnen",
+        "richtigeAntwort": 2,
+        "antworten": [
+            "3",
+            "7",
+            "9",
+            "4"
+        ]
     }
 ]

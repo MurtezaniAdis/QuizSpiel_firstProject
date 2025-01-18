@@ -92,7 +92,7 @@
             </children>
             </HBox>
         </VBox>
-      <Label fx:id="goToResultpage" alignment="CENTER" onMouseClicked="#goToResultpage" prefHeight="42.0" prefWidth="168.0" styleClass="goToResultpage" text="Go To Resultpage">
+      <Label fx:id="goToResultpage" alignment="CENTER" onMouseClicked="#goToResultpage" prefHeight="53.0" prefWidth="178.0" styleClass="goToResultpage" text="Go To Resultpage">
          <font>
             <Font size="18.0" />
          </font></Label>

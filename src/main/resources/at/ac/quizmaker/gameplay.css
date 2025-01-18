@@ -15,24 +15,28 @@
 }
 
 .option{
+    -fx-font-weight: bold;
     -fx-background-color: yellow;
     -fx-text-fill: black;
     -fx-background-radius: 20px;
 }
 
 .rightAnswer{
+    -fx-font-weight: bold;
     -fx-background-color: #5ee153;
     -fx-text-fill: black;
     -fx-background-radius: 20px;
 }
 
 .wrongAnswer{
+    -fx-font-weight: bold;
     -fx-background-color: #e63a3a;
     -fx-text-fill: black;
     -fx-background-radius: 20px;
 }
 
 .goToResultpage{
+    -fx-font-weight: bold;
     -fx-background-color: yellow;
     -fx-text-fill: black;
     -fx-background-radius: 10px;

@@ -127,7 +127,7 @@ public class startpageController {
             newQuestion.put("titel", difficulty);
             newQuestion.put("frage", question);
             newQuestion.put("antworten", new JSONArray(answers));
-            newQuestion.put("richtigeAntwort", correctAnswer);
+            newQuestion.put("richtigeAntwort", (correctAnswer - 1) );
 
 
             questionsArray.put(newQuestion);
