@@ -16,4 +16,14 @@
             <Button onAction="#exitGame" prefHeight="65.0" prefWidth="230.0" styleClass="option" text="End game" />
         </VBox>
     </VBox>
+    <!-- Schwierigkeitsauswahl -->
+
+    <!--<VBox fx:id="difficultyMenu" alignment="CENTER" prefHeight="720.0" prefWidth="1280.0" spacing="20" BorderPane.alignment="CENTER" visible="false" managed="false">
+        <Label style="-fx-font-size: 24px;" text="Choose a Difficulty" />
+        <Button onAction="#chooseEasy" prefHeight="65.0" prefWidth="230.0" styleClass="option" text="Easy (5 Questions)" />
+        <Button onAction="#chooseMedium" prefHeight="65.0" prefWidth="230.0" styleClass="option" text="Medium (10 Questions)" />
+        <Button onAction="#chooseHard" prefHeight="65.0" prefWidth="230.0" styleClass="option" text="Hard (15 Questions)" />
+        <Button onAction="#showStartMenu" prefHeight="65.0" prefWidth="230.0" styleClass="option" text="Back" />
+    </VBox>
+-->
 </HBox>

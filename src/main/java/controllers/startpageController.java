@@ -140,7 +140,7 @@ public class startpageController {
             showInfoDialog("Question added succesfully!");
         } catch (IOException e) {
             e.printStackTrace();
-            showErrorDialog("Error when saving the question.");
+            showErrorDialog("Error when adding question.");
         }
     }
 
@@ -153,7 +153,7 @@ public class startpageController {
 
     private void showErrorDialog(String message) {
         Alert alert = new Alert(Alert.AlertType.ERROR, message, ButtonType.OK);
-        alert.setTitle("Error");
+        alert.setTitle("Fehler");
         alert.setHeaderText(null);
         alert.showAndWait();
     }
