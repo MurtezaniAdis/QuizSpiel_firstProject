@@ -3,18 +3,27 @@
 <?import javafx.scene.control.Button?>
 <?import javafx.scene.control.Label?>
 <?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
 <?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
 
-<BorderPane prefHeight="720.0" prefWidth="1280.0" stylesheets="@startpage.css" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/23.0.1" fx:controller="controllers.startpageController">
-   <left>
-        <VBox alignment="CENTER" prefHeight="720.0" prefWidth="1280.0" spacing="10" BorderPane.alignment="CENTER">
-            <Label style="-fx-font-size: 36px; -fx-font-weight: bold; -fx-text-fill: black;" text="Wer wird Millionär?" />
-            <Label style="-fx-font-size: 18px; -fx-text-fill: gray;" text="Das ultimative Quizspiel" />
-           <VBox alignment="CENTER" spacing="20">
-               <Button fx:id="btnStart" onAction="#startGame" prefHeight="50" prefWidth="200" styleClass="menu-button" text="Spiel starten" />
-               <Button fx:id="btnAddQuestion" onAction="#addQuestion" prefHeight="50" prefWidth="200" styleClass="menu-button" text="Fragen hinzufügen" />
-               <Button fx:id="btnExit" onAction="#exitGame" prefHeight="50" prefWidth="200" styleClass="menu-button" text="Beenden" />
-           </VBox>
+<HBox prefHeight="720.0" prefWidth="1280.0" stylesheets="@startpage.css" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controllers.startpageController">
+    <VBox alignment="CENTER" prefHeight="720.0" prefWidth="1280.0" spacing="10" BorderPane.alignment="CENTER">
+        <Label style="-fx-font-size: 36px; -fx-font-weight: bold;" text="Wer wird Millionär?" />
+        <Label style="-fx-font-size: 18px;" text="Das ultimative Quizspiel" />
+        <VBox alignment="CENTER" spacing="20">
+            <Button fx:id="btnStart" onAction="#startGame" prefHeight="65.0" prefWidth="230.0" styleClass="option" text="Spiel starten">
+            <font>
+               <Font size="18.0" />
+            </font></Button>
+            <Button fx:id="btnAddQuestion" onAction="#addQuestion" prefHeight="65.0" prefWidth="230.0" styleClass="option" text="Fragen hinzufügen">
+            <font>
+               <Font size="18.0" />
+            </font></Button>
+            <Button fx:id="btnExit" onAction="#exitGame" prefHeight="65.0" prefWidth="230.0" styleClass="option" text="Beenden">
+            <font>
+               <Font size="18.0" />
+            </font></Button>
         </VBox>
-   </left>
-</BorderPane>
+    </VBox>
+</HBox>
