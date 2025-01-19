@@ -61,37 +61,20 @@ public class gameplayController {
     private int questionsCount = 10;
 
     List<Frage> questions = new ArrayList<>();
-
     List<Frage> chosenQuestions = new ArrayList<>();
 
-    @FXML
-    private Label changeQuestionButton;
+    @FXML private Label changeQuestionButton;
+    @FXML private Label fifty;
 
-    @FXML
-    private Label fifty;
+    @FXML private Label questionTitle;
+    @FXML private Label questionText;
 
-    @FXML
-    private Label questionTitle;
-    @FXML
-    private Label questionText;
+    @FXML private Label optionA;
+    @FXML private Label optionB;
+    @FXML private Label optionC;
+    @FXML private Label optionD;
 
-    @FXML
-    private Label optionA;
-
-    @FXML
-    private Label optionB;
-
-    @FXML
-    private Label optionC;
-
-    @FXML
-    private Label optionD;
-
-    @FXML
-    private Label goToResultpage;
-
-    @FXML
-    private Label chosenAnswer;
+    @FXML private Label goToResultpage;
 
     private String rightAnswer = "Rot";
 
@@ -99,6 +82,10 @@ public class gameplayController {
 
     private int points = 0;
 
+    /**
+     * Sets the difficulty level and loads questions accordingly
+     * @param difficulty
+     */
     public void setDifficulty(int difficulty) {
         if(difficulty == 0){
             questionsCount = 5;
@@ -116,12 +103,19 @@ public class gameplayController {
         loadQuestionOnDisplay();
     }
 
+    /**
+     * Initializes the UI elements
+     */
     public void initialize(){
         goToResultpage.setVisible(true);
         fifty.setVisible(true);
         changeQuestionButton.setVisible(true);
     }
 
+    /**
+     * Loads questions from JSON file
+     * @return List<Frage>
+     */
     private List<Frage> loadQuestionsFromJson() {
         Gson gson = new Gson();
         try (InputStream inputStream = JsonReader.class.getClassLoader().getResourceAsStream("questions.json")) {
@@ -137,6 +131,10 @@ public class gameplayController {
         }
     }
 
+    /**
+     * Selects random questions for the quiz
+     * @return List<Frage>
+     */
     private List<Frage> loadChosenQuestions() {
        List<Frage> temQuestions = new ArrayList<>(questions);
         Collections.shuffle(temQuestions);
@@ -144,6 +142,9 @@ public class gameplayController {
         return temQuestions.subList(0, questionsCount);
     }
 
+    /**
+     * Displays the current question on screen
+     */
     private void loadQuestionOnDisplay(){
         if(count >= chosenQuestions.size()){
             goToResultpage.setVisible(true);
@@ -185,6 +186,9 @@ public class gameplayController {
         }
     }
 
+    /**
+     * 1.Joker: Changes the current question
+     */
     public void changeQuestion(){
         List<Frage> remainingQuestions = new ArrayList<>(questions);
         remainingQuestions.removeAll(chosenQuestions);
@@ -204,6 +208,9 @@ public class gameplayController {
         changeQuestionButton.setVisible(false);
     }
 
+    /**
+     * 2.Joker: It removes two options, which are not the right answer.
+     */
     public void useFifty(){
         int fiftyCount = 0;
         if(fiftyCount < 2 && !optionA.getText().equals(rightAnswer)){
@@ -224,6 +231,10 @@ public class gameplayController {
         fifty.setVisible(false);
     }
 
+    /**
+     * Checks if the selected answer is correct
+     * @param event
+     */
     @FXML
     public void checkAnswer(MouseEvent event) {
         Label chosenAnswer = (Label) event.getSource();
@@ -262,6 +273,11 @@ public class gameplayController {
         delay.play();
     }
 
+    /**
+     * Navigates to the result page
+     * @param actionEvent
+     * @throws IOException
+     */
     public void goToResultpage(MouseEvent actionEvent) throws IOException {
         FXMLLoader fxmlLoader = new FXMLLoader(getClass().getResource("resultpage.fxml"));
         Stage stage = (Stage)((Node)actionEvent.getSource()).getScene().getWindow();
