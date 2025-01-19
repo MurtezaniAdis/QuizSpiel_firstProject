@@ -98,31 +98,7 @@ public class difficultyController {
             alert.showAndWait();
         }
     }
-/*
-    private void goToGameplay() {
-        try {
-            // Lade das FXML-File und den zugehörigen Controller für das Gameplay
-            FXMLLoader loader = new FXMLLoader(getClass().getResource("/at/ac/quizmaker/gameplay.fxml"));
 
-            // Setze den Controller für die Gameplay-Scene, wenn nötig
-            loader.setController(new gameplayController()); // Optional, wenn du GameplayController initialisieren möchtest
-
-            // Lade die root-Elemente der Szene
-            Parent root = loader.load();
-
-            // Hole die aktuelle Stage (das Fenster)
-            Stage stage = (Stage) easyButton.getScene().getWindow(); // Ersetze easyButton mit einem UI-Element von dieser Seite
-
-            // Setze die neue Szene (Gameplay)
-            Scene scene = new Scene(root);
-            stage.setScene(scene);
-
-            // Stage anzeigen
-            stage.show();
-        } catch (IOException e) {
-            e.printStackTrace(); // Fehlerbehandlung
-        }
-    }*/
 
     public static int getQuestionCount() {
         return questionCount; // Zugriff auf die Anzahl der Fragen
