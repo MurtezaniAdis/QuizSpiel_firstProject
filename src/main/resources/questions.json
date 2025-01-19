@@ -130,5 +130,93 @@
             "3",
             "7"
         ]
+    },
+    {
+        "frage": "What is the capital of Canada?",
+        "titel": "Capital Cities",
+        "richtigeAntwort": 2,
+        "antworten": [
+            "Toronto",
+            "Vancouver",
+            "Ottawa",
+            "Montreal"
+        ]
+    },
+    {
+        "frage": "Which planet is known as the Red Planet?",
+        "titel": "Space",
+        "richtigeAntwort": 1,
+        "antworten": [
+            "Earth",
+            "Mars",
+            "Jupiter",
+            "Venus"
+        ]
+    },
+    {
+        "frage": "Who wrote 'Hamlet'?",
+        "titel": "Literature",
+        "richtigeAntwort": 0,
+        "antworten": [
+            "William Shakespeare",
+            "Charles Dickens",
+            "Jane Austen",
+            "Mark Twain"
+        ]
+    },
+    {
+        "frage": "Which element has the chemical symbol 'O'?",
+        "titel": "Chemistry",
+        "richtigeAntwort": 2,
+        "antworten": [
+            "Gold",
+            "Osmium",
+            "Oxygen",
+            "Oxalate"
+        ]
+    },
+    {
+        "frage": "Who painted the Mona Lisa?",
+        "titel": "Art",
+        "richtigeAntwort": 0,
+        "antworten": [
+            "Leonardo da Vinci",
+            "Vincent van Gogh",
+            "Pablo Picasso",
+            "Claude Monet"
+        ]
+    },
+    {
+        "frage": "What is the largest ocean on Earth?",
+        "titel": "Geography",
+        "richtigeAntwort": 1,
+        "antworten": [
+            "Atlantic Ocean",
+            "Pacific Ocean",
+            "Indian Ocean",
+            "Arctic Ocean"
+        ]
+    },
+    {
+        "frage": "Which year did World War II end?",
+        "titel": "History",
+        "richtigeAntwort": 3,
+        "antworten": [
+            "1918",
+            "1939",
+            "1943",
+            "1945"
+        ]
+    },
+    {
+        "frage": "What is the main ingredient in traditional Japanese miso soup?",
+        "titel": "Food",
+        "richtigeAntwort": 2,
+        "antworten": [
+            "Rice",
+            "Seaweed",
+            "Miso paste",
+            "Tofu"
+        ]
     }
 ]

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml" fx:controller="controllers.difficultyController">
+    <Label text="Choose Difficulty Level" layoutX="150" layoutY="50" />
+    <VBox alignment="CENTER" spacing="20" layoutX="150" layoutY="100">
+        <Button onAction="#selectEasy" prefHeight="65.0" prefWidth="230.0" styleClass="option" text="Easy" />
+        <Button onAction="#selectMedium" prefHeight="65.0" prefWidth="230.0" styleClass="option" text="Medium" />
+        <Button onAction="#selectHard" prefHeight="65.0" prefWidth="230.0" styleClass="option" text="Difficult" />
+    </VBox>
+</AnchorPane>
+
