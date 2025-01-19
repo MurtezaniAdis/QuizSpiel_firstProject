@@ -1,7 +1,7 @@
 /* resultpage.css */
 /* Root with fixed background */
 .root {
-    -fx-background-image: url("rectangle.jpg"); /* Replace with your background image */
+    -fx-background-image: url("resultpage_Background.png"); /* Replace with your background image */
     -fx-background-size: cover;               /* Scale the image to cover the entire window */
     -fx-background-repeat: no-repeat;         /* Prevent tiling */
     -fx-background-position: center;          /* Ensure the image stays centered */
@@ -17,28 +17,23 @@
 }
 
 
-/* Neon button with glowing border */
+/* Neon Button */
 .neon-button {
-    -fx-background-color: rgba(0, 0, 0, 0.5); /* Semi-transparent black background */
-    -fx-text-fill: white; /* Text color */
-    -fx-font-size: 24px; /* Font size */
-    -fx-border-color: white; /* Neon violet border */
-    -fx-border-width: 1px; /* Border thickness */
-    -fx-border-radius: 10px; /* Slightly rounded edges */
-    -fx-background-radius: 10px; /* Matches border rounding */
-
-    /* Neon glow effect
-    -fx-effect: dropshadow(gaussian, violet, 10, 2, 0, 0); /* Bright violet glow */
+    -fx-background-color: rgba(0, 0, 0, 0); /* Semi-transparent black background */
+    -fx-text-fill: black; /* Button text color */
+    -fx-font-size: 25px; /* Default font size */
+    -fx-font-weight: bold; /* Bold text */
+    -fx-border-color: transparent; /* No border by default */
+    -fx-border-width: 0; /* No border width */
 }
 
-/* Hover effect for neon button
+/* Hover effect for the neon button */
 .neon-button:hover {
-    -fx-border-color: purple; /* Brighter border when hovered
-    -fx-effect: dropshadow(gaussian, purple, 25, 1.0, 0, 0); /* Stronger glow
-}*/
+    -fx-font-size: 30px; /* Increase font size on hover */
+    -fx-text-fill: black; /* Change text color on hover */
 
-/* Press effect for neon button */
-.neon-button:pressed {
-    -fx-background-color: rgba(0, 0, 0, 0.7); /* Slightly darker when clicked */
-    -fx-effect: dropshadow(gaussian, darkviolet, 15, 0.8, 0, 0); /* Dimmer glow */
 }
+
+
+
+
