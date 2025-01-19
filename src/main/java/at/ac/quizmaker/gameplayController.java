@@ -12,7 +12,7 @@ import javafx.scene.input.MouseEvent;
 import javafx.scene.layout.HBox;
 import javafx.stage.Stage;
 
-import com.google.gson.Gson;                // zum parsen der JSON-Files
+import com.google.gson.Gson;
 import com.google.gson.JsonIOException;
 import javafx.util.Duration;
 
@@ -53,9 +53,14 @@ public class gameplayController {
         }
     }
 
+    private int questionsCount = 10;
+
     List<Frage> questions = new ArrayList<>();
 
     List<Frage> chosenQuestions = new ArrayList<>();
+
+    @FXML
+    private Label changeQuestionButton;
 
     @FXML
     private Label fifty;
@@ -89,9 +94,22 @@ public class gameplayController {
 
     private int points = 0;
 
+    public void setDifficulty(int difficulty) {
+        if(difficulty == 0){
+            questionsCount = 5;
+        }
+        else if(difficulty == 1){
+            questionsCount = 10;
+        }
+        else{
+            questionsCount = 15;
+        }
+    }
+
     public void initialize(){
         goToResultpage.setVisible(true);
         fifty.setVisible(true);
+        changeQuestionButton.setVisible(true);
 
         questions = loadQuestionsFromJson();
 
@@ -118,7 +136,7 @@ public class gameplayController {
        List<Frage> temQuestions = new ArrayList<>(questions);
         Collections.shuffle(temQuestions);
 
-        return temQuestions.subList(0, 10);
+        return temQuestions.subList(0, questionsCount);
     }
 
     private void loadQuestionOnDisplay(){
@@ -162,42 +180,24 @@ public class gameplayController {
         }
     }
 
-//    public void changeQuestion(){
-//        // Es wird eine Frage in chosenQuestions hinzugefügt, welche noch nicht in Liste gibt.
-//
-//        boolean newQuestionAdded = false;
-//        int newQuestionIndex = 0;
-//        Frage newChosenQuestion;
-//
-//        while(!newQuestionAdded){ // Die Schleife endet, wenn die neue Frage hinzugefügt wurde.
-//
-//            boolean newQuestionFound = false;
-//            int newChosenQuestionIndex = 0;
-//            Frage b = questions.get(newQuestionIndex);
-//
-//            while(!newQuestionFound){ // Die Schleife läuft, bis wenn die Frage sich in chosenFragen nicht befindet.
-//                Frage a = chosenQuestions.get(newChosenQuestionIndex);
-//                if(a.getFrage().equals(b.getFrage())){
-//                    newQuestionFound = true;
-//                    newQuestionIndex++;
-//                }
-//                else{
-//                    newChosenQuestionIndex++;
-//                }
-//            }
-//
-//        }
-//
-//        System.out.println(chosenQuestions.size());
-//
-//        for(int i = 0 ; i < chosenQuestions.size(); i++){
-//            if(chosenQuestions.get(i).getFrage().equals(questionText.getText())){
-//                chosenQuestions.remove(i);
-//            }
-//        }
-//
-//        System.out.println(chosenQuestions.size());
-//    }
+    public void changeQuestion(){
+        List<Frage> remainingQuestions = new ArrayList<>(questions);
+        remainingQuestions.removeAll(chosenQuestions);
+        Collections.shuffle(remainingQuestions);
+
+        chosenQuestions.add(remainingQuestions.getFirst());
+
+        for(int i = 0 ; i < chosenQuestions.size(); i++){
+            if(chosenQuestions.get(i).getFrage().equals(questionText.getText())){
+                chosenQuestions.remove(i);
+                break;
+            }
+        }
+
+        count--;
+        loadQuestionOnDisplay();
+        changeQuestionButton.setVisible(false);
+    }
 
     public void useFifty(){
         int fiftyCount = 0;

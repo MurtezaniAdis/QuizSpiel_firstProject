@@ -15,13 +15,22 @@
 }
 
 .option{
+    -fx-font-size: 18px;
     -fx-font-weight: bold;
+    -fx-background-color: rgba(255, 255, 0, 0);
+    -fx-text-fill: yellow;
+    -fx-background-radius: 20px;
+    -fx-border-color: yellow;
+    -fx-border-radius: 20px;
+}
+
+.option:hover{
     -fx-background-color: yellow;
     -fx-text-fill: black;
-    -fx-background-radius: 20px;
 }
 
 .rightAnswer{
+    -fx-font-size: 18px;
     -fx-font-weight: bold;
     -fx-background-color: #5ee153;
     -fx-text-fill: black;
@@ -29,6 +38,7 @@
 }
 
 .wrongAnswer{
+    -fx-font-size: 18px;
     -fx-font-weight: bold;
     -fx-background-color: #e63a3a;
     -fx-text-fill: black;

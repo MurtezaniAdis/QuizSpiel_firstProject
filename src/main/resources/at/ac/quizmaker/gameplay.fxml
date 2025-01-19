@@ -13,7 +13,7 @@
         </padding>
       <HBox spacing="40.0">
          <children>
-            <Label fx:id="changeQuestion" alignment="CENTER" prefHeight="40.0" prefWidth="120.0" styleClass="joker" text="Change question">
+            <Label fx:id="changeQuestionButton" alignment="CENTER" onMouseClicked="#changeQuestion" prefHeight="40.0" prefWidth="120.0" styleClass="joker" text="Change question">
                <font>
                   <Font name="System Bold" size="14.0" />
                </font>
@@ -52,17 +52,11 @@
                <padding>
                   <Insets left="20.0" />
                </padding>
-               <font>
-                  <Font size="18.0" />
-               </font>
             </Label>
             <Label fx:id="optionB" maxHeight="90.0" maxWidth="310.0" onMouseClicked="#checkAnswer" prefHeight="90.0" prefWidth="310.0" styleClass="option" text="Rot">
                <padding>
                   <Insets left="20.0" />
                </padding>
-               <font>
-                  <Font size="18.0" />
-               </font>
             </Label>
             </HBox>
             <HBox prefHeight="140.0" prefWidth="839.0" spacing="40.0">
@@ -77,17 +71,11 @@
                   <padding>
                      <Insets left="20.0" />
                   </padding>
-                  <font>
-                     <Font size="18.0" />
-                  </font>
                </Label>
                <Label fx:id="optionD" maxHeight="90.0" maxWidth="310.0" onMouseClicked="#checkAnswer" prefHeight="90.0" prefWidth="310.0" styleClass="option" text="Blau">
                   <padding>
                      <Insets left="20.0" />
                   </padding>
-                  <font>
-                     <Font size="18.0" />
-                  </font>
                </Label>
             </children>
             </HBox>
