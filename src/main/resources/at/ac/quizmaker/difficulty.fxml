@@ -1,17 +1,32 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import java.lang.*?>
-<?import java.util.*?>
-<?import javafx.scene.*?>
-<?import javafx.scene.control.*?>
-<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
 
-<AnchorPane xmlns:fx="http://javafx.com/fxml" fx:controller="controllers.difficultyController">
-    <Label text="Choose Difficulty Level" layoutX="150" layoutY="50" />
-    <VBox alignment="CENTER" spacing="20" layoutX="150" layoutY="100">
-        <Button onAction="#selectEasy" prefHeight="65.0" prefWidth="230.0" styleClass="option" text="Easy" />
-        <Button onAction="#selectMedium" prefHeight="65.0" prefWidth="230.0" styleClass="option" text="Medium" />
-        <Button onAction="#selectHard" prefHeight="65.0" prefWidth="230.0" styleClass="option" text="Difficult" />
+<HBox alignment="CENTER" prefHeight="720.0" prefWidth="1280.0" stylesheets="@difficulty.css" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controllers.difficultyController">
+    <VBox alignment="CENTER" spacing="20">
+        <Label text="Choose Difficulty Level">
+         <font>
+            <Font size="36.0" />
+         </font>
+         <VBox.margin>
+            <Insets bottom="25.0" />
+         </VBox.margin></Label>
+        <Button onAction="#selectEasy" prefHeight="65.0" prefWidth="230.0" styleClass="option" text="Easy">
+         <font>
+            <Font size="18.0" />
+         </font></Button>
+        <Button onAction="#selectMedium" prefHeight="65.0" prefWidth="230.0" styleClass="option" text="Medium">
+         <font>
+            <Font size="18.0" />
+         </font></Button>
+        <Button onAction="#selectHard" prefHeight="65.0" prefWidth="230.0" styleClass="option" text="Difficult">
+         <font>
+            <Font size="18.0" />
+         </font></Button>
     </VBox>
-</AnchorPane>
-
+</HBox>

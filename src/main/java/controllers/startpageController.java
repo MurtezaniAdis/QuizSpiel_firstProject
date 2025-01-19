@@ -8,6 +8,7 @@ import javafx.scene.Parent;
 import javafx.scene.Scene;
 import javafx.scene.control.Alert;
 import javafx.scene.control.ButtonType;
+import javafx.scene.control.DialogPane;
 import javafx.scene.control.TextInputDialog;
 import javafx.stage.Stage;
 import org.json.JSONArray;
@@ -55,7 +56,7 @@ public class startpageController {
 
             // Überprüfen, ob das eingegebene Passwort korrekt ist
             if (enteredPassword.isEmpty() || !enteredPassword.get().equals(passwort)) {
-                showErrorDialog("Wrong password. No authorization to add new questions");
+                showErrorDialog("Wrong password. No authorization to add new questions.");
                 return; // Beende die Methode, wenn das Passwort falsch ist
             }
 
@@ -148,13 +149,23 @@ public class startpageController {
         Alert alert = new Alert(Alert.AlertType.INFORMATION, message, ButtonType.OK);
         alert.setTitle("Information");
         alert.setHeaderText(null);
+
+        DialogPane dialogPane = alert.getDialogPane();
+        dialogPane.getStylesheets().add(getClass().getResource("/at/ac/quizmaker/startpage.css").toExternalForm());
+        dialogPane.getStyleClass().add("custom-alert");
+
         alert.showAndWait();
     }
 
     private void showErrorDialog(String message) {
         Alert alert = new Alert(Alert.AlertType.ERROR, message, ButtonType.OK);
-        alert.setTitle("Fehler");
+        alert.setTitle("Error");
         alert.setHeaderText(null);
+
+        DialogPane dialogPane = alert.getDialogPane();
+        dialogPane.getStylesheets().add(getClass().getResource("/at/ac/quizmaker/startpage.css").toExternalForm());
+        dialogPane.getStyleClass().add("custom-alert");
+
         alert.showAndWait();
     }
 
