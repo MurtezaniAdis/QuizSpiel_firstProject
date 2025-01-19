@@ -1,5 +1,6 @@
 package at.ac.quizmaker;
 
+import javafx.animation.ScaleTransition;
 import javafx.event.ActionEvent;
 import javafx.fxml.FXML;
 import javafx.fxml.FXMLLoader;
@@ -8,10 +9,13 @@ import javafx.geometry.Pos;
 import javafx.scene.Node;
 import javafx.scene.Scene;
 import javafx.scene.control.Label;
+import javafx.scene.effect.DropShadow;
 import javafx.scene.image.Image;
 import javafx.scene.image.ImageView;
 import javafx.scene.layout.StackPane;
+import javafx.scene.paint.Color;
 import javafx.stage.Stage;
+import javafx.util.Duration;
 
 import java.io.IOException;
 
@@ -26,6 +30,11 @@ public class resultpageController {
 
     @FXML
     public void initialize() {
+        // Set the halo effect
+        addHaloEffect();
+
+        // Add the pulsing effect
+        addPulsingEffect();
         System.out.println("Result Page Initialized");
 
         // Check if coinImage is null
@@ -48,6 +57,31 @@ public class resultpageController {
 
         // Add a margin to adjust the position if needed
         StackPane.setMargin(coinImage, new Insets(0, 0, 50, 0)); // 50px from the bottom
+    }
+
+    /**
+     * Adds a glowing halo effect around the coin.
+     */
+    private void addHaloEffect() {
+        DropShadow halo = new DropShadow();
+        halo.setColor(Color.GOLD); // Halo color
+        halo.setRadius(50);       // Size of the halo
+        halo.setSpread(0.6);      // Intensity of the halo
+        coinImage.setEffect(halo);
+    }
+
+    /**
+     * Adds a pulsing effect to the coin.
+     */
+    private void addPulsingEffect() {
+        ScaleTransition scaleTransition = new ScaleTransition(Duration.seconds(1), coinImage);
+        scaleTransition.setFromX(1.0); // Start at normal size
+        scaleTransition.setFromY(1.0);
+        scaleTransition.setToX(1.2);   // Scale up to 120%
+        scaleTransition.setToY(1.2);
+        scaleTransition.setAutoReverse(true); // Scale back down
+        scaleTransition.setCycleCount(ScaleTransition.INDEFINITE); // Repeat forever
+        scaleTransition.play();
     }
 
 
