@@ -120,7 +120,6 @@ public class gameplayController {
         goToResultpage.setVisible(true);
         fifty.setVisible(true);
         changeQuestionButton.setVisible(true);
-
     }
 
     private List<Frage> loadQuestionsFromJson() {
@@ -175,7 +174,7 @@ public class gameplayController {
 
 
             Frage frage = chosenQuestions.get(count);
-            questionTitle.setText((count + 1) + ". " + frage.getTitel());
+            questionTitle.setText((count + 1) + " of " + questionsCount + ": " + frage.getTitel());
             questionText.setText(frage.getFrage());
             optionA.setText(frage.getAntworten()[0]);
             optionB.setText(frage.getAntworten()[1]);
