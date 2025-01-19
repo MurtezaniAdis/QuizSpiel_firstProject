@@ -1,6 +1,40 @@
 /* resultpage.css */
+/* Root with fixed background */
 .root {
-    -fx-background-image: url("rectangle.jpg");
-    -fx-background-size: cover; /* Scale the image to cover the entire scene */
-    -fx-background-repeat: no-repeat; /* Prevent tiling */
+    -fx-background-image: url("rectangle.jpg"); /* Replace with your background image */
+    -fx-background-size: cover;               /* Scale the image to cover the entire window */
+    -fx-background-repeat: no-repeat;         /* Prevent tiling */
+    -fx-background-position: center;          /* Ensure the image stays centered */
+}
+
+.dim-overlay {
+    -fx-background-color: rgba(0, 0, 0, 0.5); /* Black overlay with 50% opacity */
+}
+
+
+
+/* Neon button with glowing border */
+.neon-button {
+    -fx-background-color: rgba(0, 0, 0, 0.5); /* Semi-transparent black background */
+    -fx-text-fill: white; /* Text color */
+    -fx-font-size: 24px; /* Font size */
+    -fx-border-color: white; /* Neon violet border */
+    -fx-border-width: 1px; /* Border thickness */
+    -fx-border-radius: 10px; /* Slightly rounded edges */
+    -fx-background-radius: 10px; /* Matches border rounding */
+
+    /* Neon glow effect
+    -fx-effect: dropshadow(gaussian, violet, 10, 2, 0, 0); /* Bright violet glow */
+}
+
+/* Hover effect for neon button
+.neon-button:hover {
+    -fx-border-color: purple; /* Brighter border when hovered
+    -fx-effect: dropshadow(gaussian, purple, 25, 1.0, 0, 0); /* Stronger glow
+}*/
+
+/* Press effect for neon button */
+.neon-button:pressed {
+    -fx-background-color: rgba(0, 0, 0, 0.7); /* Slightly darker when clicked */
+    -fx-effect: dropshadow(gaussian, darkviolet, 15, 0.8, 0, 0); /* Dimmer glow */
 }

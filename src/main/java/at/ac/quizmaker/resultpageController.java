@@ -14,26 +14,39 @@ public class resultpageController {
     @FXML
     private Label resultText;
     @FXML
-    private Label gameOverText;
+    private Label gameOverText1;
+    @FXML
+    private Label gameOverText2;
 
     /**
      * Update the result page based on the points.
      * @param points Number of points scored.
      */
     public void displayResult(int points) {
-        String message;
+        String secondWord;
+        String firstWord;
 
-        // Determine the message based on the points
+        // Determine the result based on points
         if (points == 10000) {
-            message = "YOU WIN";
-        } else if (points >= 6000 && points <10000) {
-            message = "NOT BAD";
+            firstWord = "YOU";
+            secondWord = "WIN";
+            //gameOverText1.setStyle("-fx-text-fill: lime;"); // Green for "YOU"
+            //gameOverText2.setStyle("-fx-text-fill: lime;"); // Green for "WIN"
+        } else if (points >= 6000 && points < 10000) {
+            firstWord = "NOT";
+            secondWord = "BAD";
+            //gameOverText1.setStyle("-fx-font-size: 90px; -fx-font-weight: bold; -fx-text-fill: red");
+            //gameOverText2.setStyle("-fx-text-fill: yellow;"); // Yellow for "BAD"
         } else {
-            message = "YOU LOSE";
+            firstWord = "YOU";
+            secondWord = "LOSE";
+            gameOverText1.setStyle("-fx-font-size: 90px; -fx-font-weight: bold; -fx-text-fill: yellow");
+            gameOverText2.setStyle("-fx-font-size: 90px; -fx-font-weight: bold; -fx-text-fill: yellow");
         }
 
-        // Update the UI elements
-        gameOverText.setText(message);
+        // Update the labels
+        gameOverText1.setText(firstWord);
+        gameOverText2.setText(secondWord);
         resultText.setText("You scored " + points + " coins!");
     }
 
