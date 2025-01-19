@@ -1,7 +1,7 @@
 /* resultpage.css */
 /* Root with fixed background */
 .root {
-    -fx-background-image: url("resultpage_Background.jpg"); /* Replace with your background image */
+    -fx-background-image: url("resultpage_Background.png"); /* Replace with your background image */
     -fx-background-size: cover;               /* Scale the image to cover the entire window */
     -fx-background-repeat: no-repeat;         /* Prevent tiling */
     -fx-background-position: center;          /* Ensure the image stays centered */
@@ -19,36 +19,21 @@
 
 /* Neon Button */
 .neon-button {
-    -fx-background-color: rgba(0, 0, 0, 0.3); /* Semi-transparent black background */
-    -fx-text-fill: white; /* White text */
-    -fx-font-size: 24px; /* Font size */
+    -fx-background-color: rgba(0, 0, 0, 0); /* Semi-transparent black background */
+    -fx-text-fill: black; /* Button text color */
+    -fx-font-size: 25px; /* Default font size */
     -fx-font-weight: bold; /* Bold text */
-    -fx-border-color: lightblue; /* Neon cyan border */
-    -fx-border-width: 1px; /* Border thickness */
-    -fx-border-radius: 15px; /* Slightly rounded edges */
-    -fx-background-radius: 15px; /* Matches border curvature */
-
-    /* Neon glow effect */
-    -fx-effect: dropshadow(gaussian, blueviolet, 20, 0.4, 0, 0); /* Cyan neon glow */
-    -fx-padding: 0; /* Space inside the button */
-    -fx-cursor: hand; /* Cursor changes to pointer */
+    -fx-border-color: transparent; /* No border by default */
+    -fx-border-width: 0; /* No border width */
 }
 
 /* Hover effect for the neon button */
 .neon-button:hover {
-    -fx-background-color: rgba(0, 0, 0, 0.3); /* Lighter black background */
-    -fx-text-fill: white; /* Text color changes to yellow */
-    -fx-border-color: yellow; /* Glow matches text color */
-    -fx-effect: dropshadow(gaussian, yellow, 20, 0.6, 0, 0); /* Stronger glow */
+    -fx-font-size: 30px; /* Increase font size on hover */
+    -fx-text-fill: black; /* Change text color on hover */
+
 }
 
-/* Press effect for the neon button
-.neon-button:pressed {
-    -fx-background-color: rgba(255, 255, 0, 0.7); /* Slightly darker yellow when pressed
-    -fx-text-fill: black; /* Text changes to black
-    -fx-border-color: lime; /* Border glow changes to lime
-    -fx-effect: dropshadow(gaussian, lime, 15, 0.9, 0, 0); /* Dimmer glow
-} */
 
 
 
