@@ -11,6 +11,10 @@
     -fx-background-color: rgba(0, 0, 0, 0.5); /* Black overlay with 50% opacity */
 }
 
+/* Coin Image Glow */
+.coin-image {
+    -fx-effect: dropshadow(gaussian, gold, 20, 0.8, 0, 0);
+}
 
 
 /* Neon button with glowing border */
