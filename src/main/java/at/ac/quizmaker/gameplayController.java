@@ -3,11 +3,15 @@ package at.ac.quizmaker;
 import com.google.gson.reflect.TypeToken;
 import com.google.gson.stream.JsonReader;
 import javafx.animation.PauseTransition;
+import javafx.beans.property.SimpleStringProperty;
+import javafx.beans.property.StringProperty;
 import javafx.fxml.FXML;
 import javafx.fxml.FXMLLoader;
 import javafx.scene.Node;
 import javafx.scene.Scene;
 import javafx.scene.control.Label;
+import javafx.scene.control.TableColumn;
+import javafx.scene.control.cell.TextFieldTableCell;
 import javafx.scene.input.MouseEvent;
 import javafx.scene.layout.HBox;
 import javafx.stage.Stage;
@@ -16,6 +20,7 @@ import com.google.gson.Gson;
 import com.google.gson.JsonIOException;
 import javafx.util.Duration;
 
+import javax.swing.text.TableView;
 import java.io.*;
 import java.lang.reflect.Type;
 import java.util.ArrayList;
@@ -104,6 +109,11 @@ public class gameplayController {
         else{
             questionsCount = 15;
         }
+
+        questions = loadQuestionsFromJson();
+
+        chosenQuestions = loadChosenQuestions();
+        loadQuestionOnDisplay();
     }
 
     public void initialize(){
@@ -111,10 +121,6 @@ public class gameplayController {
         fifty.setVisible(true);
         changeQuestionButton.setVisible(true);
 
-        questions = loadQuestionsFromJson();
-
-        chosenQuestions = loadChosenQuestions();
-        loadQuestionOnDisplay();
     }
 
     private List<Frage> loadQuestionsFromJson() {
