@@ -19,6 +19,8 @@ import javafx.util.Duration;
 
 import java.io.IOException;
 
+
+
 public class resultpageController {
     public ImageView coinImage;
     @FXML
@@ -77,8 +79,8 @@ public class resultpageController {
         ScaleTransition scaleTransition = new ScaleTransition(Duration.seconds(1), coinImage);
         scaleTransition.setFromX(1.0); // Start at normal size
         scaleTransition.setFromY(1.0);
-        scaleTransition.setToX(1.2);   // Scale up to 120%
-        scaleTransition.setToY(1.2);
+        scaleTransition.setToX(1.1);   // Scale up to 120%
+        scaleTransition.setToY(1.1);
         scaleTransition.setAutoReverse(true); // Scale back down
         scaleTransition.setCycleCount(ScaleTransition.INDEFINITE); // Repeat forever
         scaleTransition.play();
