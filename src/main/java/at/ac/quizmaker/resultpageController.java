@@ -1,6 +1,8 @@
 package at.ac.quizmaker;
 
+import javafx.animation.KeyFrame;
 import javafx.animation.ScaleTransition;
+import javafx.animation.Timeline;
 import javafx.event.ActionEvent;
 import javafx.fxml.FXML;
 import javafx.fxml.FXMLLoader;
@@ -17,21 +19,24 @@ import javafx.scene.paint.Color;
 import javafx.stage.Stage;
 import javafx.util.Duration;
 
+import javafx.scene.control.Button;
+
 import java.io.IOException;
 
 
 
 public class resultpageController {
-    public ImageView coinImage;
+
+    private final ButtonSound buttonSound = new ButtonSound(); // Initialize the sound utility
+
     @FXML
-    private Label resultText;
-    @FXML
-    private Label gameOverText1;
-    @FXML
-    private Label gameOverText2;
+    private Button myButton; // Reference to your button in the FXML file
 
     @FXML
     public void initialize() {
+        // Attach the click sound to the button
+        myButton.setOnAction(this::handleButtonClick);
+
         // Set the halo effect
         addHaloEffect();
 
@@ -59,7 +64,30 @@ public class resultpageController {
 
         // Add a margin to adjust the position if needed
         StackPane.setMargin(coinImage, new Insets(0, 0, 50, 0)); // 50px from the bottom
+
     }
+
+    @FXML
+    public void handleButtonClick(ActionEvent event) {
+        // Play the sound
+        new Thread(() -> buttonSound.playSound("src/main/resources/at/ac/quizmaker/button-click.wav")).start();
+
+        // Delay the transition by 1 second (to allow sound to play)
+        Timeline timeline = new Timeline(new KeyFrame(Duration.seconds(1), e -> goToStartpage(event)));
+        timeline.setCycleCount(1);
+        timeline.play();
+    }
+
+
+
+    public ImageView coinImage;
+    @FXML
+    private Label resultText;
+    @FXML
+    private Label gameOverText1;
+    @FXML
+    private Label gameOverText2;
+
 
     /**
      * Adds a glowing halo effect around the coin.
@@ -120,10 +148,21 @@ public class resultpageController {
     }
 
     @FXML
-    public void goToStartpage(ActionEvent actionEvent) throws IOException {
-        FXMLLoader fxmlLoader = new FXMLLoader(getClass().getResource("startpage.fxml"));
-        Stage stage = (Stage) ((Node) actionEvent.getSource()).getScene().getWindow();
-        stage.setTitle("Startpage");
-        stage.setScene(new Scene(fxmlLoader.load()));
+    public void goToStartpage(ActionEvent actionEvent) {
+        try {
+            System.out.println("Attempting to load startpage.fxml...");
+            FXMLLoader fxmlLoader = new FXMLLoader(getClass().getResource("startpage.fxml"));
+            Scene startPageScene = new Scene(fxmlLoader.load());
+
+            Stage stage = (Stage) ((Node) actionEvent.getSource()).getScene().getWindow();
+            stage.setTitle("Start Page");
+            stage.setScene(startPageScene);
+
+            System.out.println("Transition to Start Page successful.");
+        } catch (IOException e) {
+            System.err.println("Failed to load startpage.fxml: " + e.getMessage());
+            e.printStackTrace();
+        }
     }
+
 }

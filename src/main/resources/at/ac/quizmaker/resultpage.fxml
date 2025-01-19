@@ -43,7 +43,7 @@
         <Pane prefHeight="37.0" prefWidth="1167.0" />
 
         <!-- Button -->
-        <Button alignment="CENTER" contentDisplay="CENTER" mnemonicParsing="false" onAction="#goToStartpage" prefHeight="111.0" prefWidth="387.0" styleClass="neon-button" text="Go to Start Page" textAlignment="CENTER" textFill="WHITE" />
+        <Button fx:id="myButton" alignment="CENTER" contentDisplay="CENTER" mnemonicParsing="false" onAction="#goToStartpage" onMouseClicked="#goToStartpage" prefHeight="111.0" prefWidth="387.0" styleClass="neon-button" text="Go to Start Page" textAlignment="CENTER" textFill="WHITE" />
 
         <!-- Spacer -->
         <Pane prefHeight="23.0" prefWidth="1167.0" />
