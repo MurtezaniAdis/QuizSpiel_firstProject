@@ -3,60 +3,24 @@ package at.ac.quizmaker;
 import com.google.gson.reflect.TypeToken;
 import com.google.gson.stream.JsonReader;
 import javafx.animation.PauseTransition;
-import javafx.beans.property.SimpleStringProperty;
-import javafx.beans.property.StringProperty;
 import javafx.fxml.FXML;
 import javafx.fxml.FXMLLoader;
 import javafx.scene.Node;
 import javafx.scene.Scene;
 import javafx.scene.control.Label;
-import javafx.scene.control.TableColumn;
-import javafx.scene.control.cell.TextFieldTableCell;
 import javafx.scene.input.MouseEvent;
-import javafx.scene.layout.HBox;
 import javafx.stage.Stage;
 
 import com.google.gson.Gson;
-import com.google.gson.JsonIOException;
 import javafx.util.Duration;
 
-import javax.swing.text.TableView;
 import java.io.*;
 import java.lang.reflect.Type;
 import java.util.ArrayList;
-import java.util.Collection;
 import java.util.Collections;
 import java.util.List;
 
 public class gameplayController {
-
-    public class Frage {
-        private String titel;
-        private String frage;
-        private String[] antworten;
-        private int richtigeAntwort;
-
-        public Frage(String titel, String frage, String[] antworten, int richtigeAntwort) {
-            this.titel = titel;
-            this.frage = frage;
-            this.antworten = antworten;
-            this.richtigeAntwort = richtigeAntwort;
-        }
-
-        public String getTitel() {return titel;}
-
-        public String getFrage() {
-            return frage;
-        }
-
-        public String[] getAntworten() {
-            return antworten;
-        }
-
-        public int getRichtigeAntwort() {
-            return richtigeAntwort;
-        }
-    }
 
     private int questionsCount = 10;
 
@@ -84,7 +48,7 @@ public class gameplayController {
 
     /**
      * Sets the difficulty level and loads questions accordingly
-     * @param difficulty
+     * @param difficulty: it can be 0, 1 or 2
      */
     public void setDifficulty(int difficulty) {
         if(difficulty == 0){
@@ -213,11 +177,11 @@ public class gameplayController {
      */
     public void useFifty(){
         int fiftyCount = 0;
-        if(fiftyCount < 2 && !optionA.getText().equals(rightAnswer)){
+        if(!optionA.getText().equals(rightAnswer)){
             optionA.setVisible(false);
             fiftyCount++;
         }
-        if(fiftyCount < 2 && !optionB.getText().equals(rightAnswer)){
+        if(!optionB.getText().equals(rightAnswer)){
             optionB.setVisible(false);
             fiftyCount++;
         }
@@ -233,7 +197,7 @@ public class gameplayController {
 
     /**
      * Checks if the selected answer is correct
-     * @param event
+     * @param event: the clicked option.
      */
     @FXML
     public void checkAnswer(MouseEvent event) {
@@ -269,13 +233,13 @@ public class gameplayController {
         }
 
         PauseTransition delay = new PauseTransition(Duration.seconds(3));
-        delay.setOnFinished(delayEvent -> loadQuestionOnDisplay());
+        delay.setOnFinished(_ -> loadQuestionOnDisplay());
         delay.play();
     }
 
     /**
      * Navigates to the result page
-     * @param actionEvent
+     * @param actionEvent: the stage
      * @throws IOException
      */
     public void goToResultpage(MouseEvent actionEvent) throws IOException {
