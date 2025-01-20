@@ -4,10 +4,12 @@ import at.ac.quizmaker.BackgroundMusic;
 import javafx.event.ActionEvent;
 import javafx.fxml.FXML;
 import javafx.fxml.FXMLLoader;
+import javafx.geometry.Insets;
 import javafx.scene.Node;
 import javafx.scene.Parent;
 import javafx.scene.Scene;
 import javafx.scene.control.*;
+import javafx.scene.layout.GridPane;
 import javafx.stage.Stage;
 import org.json.JSONArray;
 import org.json.JSONObject;
@@ -36,8 +38,7 @@ public class startpageController {
         } catch (IOException e) {
             e.printStackTrace();
 
-            // Fehlerdialog anzeigen
-            Alert alert = new Alert(Alert.AlertType.ERROR, "The gameplay page could not be loaded.", ButtonType.OK);
+            Alert alert = new Alert(Alert.AlertType.ERROR, "The difficulty page could not be loaded.", ButtonType.OK);
             alert.setTitle("error");
             alert.setHeaderText("Loading error");
             alert.showAndWait();
@@ -51,60 +52,92 @@ public class startpageController {
     @FXML
     private void addQuestion(ActionEvent event) {
         try {
-            // Passwortabfrage
-            String passwort = "abc"; // Das vordefinierte Passwort
+            String passwort = "abc";
 
             TextInputDialog passwortDialog = new TextInputDialog();
             passwortDialog.setHeaderText("Enter password:");
             Optional<String> enteredPassword = passwortDialog.showAndWait();
 
-            // Überprüfen, ob das eingegebene Passwort korrekt ist
             if (enteredPassword.isEmpty() || !enteredPassword.get().equals(passwort)) {
                 showErrorDialog("Wrong password. No authorization to add new questions.");
-                return; // Beende die Methode, wenn das Passwort falsch ist
+                return;
             }
 
-            // Titelabfrage für die Frage
-            TextInputDialog titelDialog = new TextInputDialog();
-            titelDialog.setHeaderText("Enter topic/category:");
-            Optional<String> titel = titelDialog.showAndWait();
+            Dialog<ButtonType> dialog = new Dialog<>();
+            dialog.setTitle("Add New Question");
+            dialog.setHeaderText("Enter the question details:");
 
-            // Eingabefelder für die Frage und Antworten erstellen
-            TextInputDialog questionDialog = new TextInputDialog();
-            questionDialog.setTitle("New Question");
-            questionDialog.setHeaderText("Enter question:");
-            Optional<String> question = questionDialog.showAndWait();
+            GridPane gridPane = new GridPane();
+            gridPane.setHgap(10);
+            gridPane.setVgap(10);
+            gridPane.setPadding(new Insets(20, 150, 10, 10));
 
-            if (!question.isPresent()) return;
+            TextField titelField = new TextField();
+            titelField.setPromptText("Topic/Category");
 
-            TextInputDialog answer1Dialog = new TextInputDialog();
-            answer1Dialog.setHeaderText("Possible answer 1:");
-            Optional<String> answer1 = answer1Dialog.showAndWait();
+            TextField questionField = new TextField();
+            questionField.setPromptText("Question");
 
-            TextInputDialog answer2Dialog = new TextInputDialog();
-            answer2Dialog.setHeaderText("Possible answer 2:");
-            Optional<String> answer2 = answer2Dialog.showAndWait();
+            TextField answer1Field = new TextField();
+            answer1Field.setPromptText("Answer 1");
 
-            TextInputDialog answer3Dialog = new TextInputDialog();
-            answer3Dialog.setHeaderText("Possible answer 3:");
-            Optional<String> answer3 = answer3Dialog.showAndWait();
+            TextField answer2Field = new TextField();
+            answer2Field.setPromptText("Answer 2");
 
-            TextInputDialog answer4Dialog = new TextInputDialog();
-            answer4Dialog.setHeaderText("Possible answer 4:");
-            Optional<String> answer4 = answer4Dialog.showAndWait();
+            TextField answer3Field = new TextField();
+            answer3Field.setPromptText("Answer 3");
 
-            TextInputDialog correctAnswerDialog = new TextInputDialog();
-            correctAnswerDialog.setHeaderText("Which answer is the correct one:");
-            Optional<String> correctAnswer = correctAnswerDialog.showAndWait();
+            TextField answer4Field = new TextField();
+            answer4Field.setPromptText("Answer 4");
 
-            if (question.isPresent() && answer1.isPresent() && answer2.isPresent() && answer3.isPresent() &&
-                    answer4.isPresent() && correctAnswer.isPresent() && titel.isPresent()) {
+            TextField correctAnswerField = new TextField();
+            correctAnswerField.setPromptText("Correct Answer (1-4)");
+
+            gridPane.add(new Label("Topic/Category:"), 0, 0);
+            gridPane.add(titelField, 1, 0);
+            gridPane.add(new Label("Question:"), 0, 1);
+            gridPane.add(questionField, 1, 1);
+            gridPane.add(new Label("Answer 1:"), 0, 2);
+            gridPane.add(answer1Field, 1, 2);
+            gridPane.add(new Label("Answer 2:"), 0, 3);
+            gridPane.add(answer2Field, 1, 3);
+            gridPane.add(new Label("Answer 3:"), 0, 4);
+            gridPane.add(answer3Field, 1, 4);
+            gridPane.add(new Label("Answer 4:"), 0, 5);
+            gridPane.add(answer4Field, 1, 5);
+            gridPane.add(new Label("Correct Answer (1-4):"), 0, 6);
+            gridPane.add(correctAnswerField, 1, 6);
+
+            dialog.getDialogPane().setContent(gridPane);
+
+            dialog.getDialogPane().getButtonTypes().addAll(ButtonType.OK, ButtonType.CANCEL);
+
+            Optional<ButtonType> result = dialog.showAndWait();
+            if (result.isPresent() && result.get() == ButtonType.OK) {
+
+                String titel = titelField.getText();
+                String question = questionField.getText();
+                String answer1 = answer1Field.getText();
+                String answer2 = answer2Field.getText();
+                String answer3 = answer3Field.getText();
+                String answer4 = answer4Field.getText();
+                int correctAnswer;
+
+                try {
+                    correctAnswer = Integer.parseInt(correctAnswerField.getText());
+                    if (correctAnswer < 1 || correctAnswer > 4) {
+                        throw new NumberFormatException();
+                    }
+                } catch (NumberFormatException e) {
+                    showErrorDialog("Correct answer must be a number between 1 and 4.");
+                    return;
+                }
 
                 saveQuestionToJson(
-                        question.get(),
-                        new String[]{answer1.get(), answer2.get(), answer3.get(), answer4.get()},
-                        Integer.parseInt(correctAnswer.get()),
-                        titel.get()
+                        question,
+                        new String[]{answer1, answer2, answer3, answer4},
+                        correctAnswer - 1,
+                        titel
                 );
             }
         } catch (Exception e) {
@@ -114,19 +147,19 @@ public class startpageController {
     }
 
 
+
     /**
      * saving the question to the JSON-File
      * @param question
      * @param answers
      * @param correctAnswer
-     * @param difficulty
+     * @param titel
      */
-    private void saveQuestionToJson(String question, String[] answers, int correctAnswer, String difficulty) {
+    private void saveQuestionToJson(String question, String[] answers, int correctAnswer, String titel) {
         try {
             String filePath = "src/main/resources/questions.json";
             JSONArray questionsArray;
 
-            // Lade bestehende Fragen oder erstelle ein neues JSON-Array
             if (Files.exists(Paths.get(filePath))) {
                 String jsonString = new String(Files.readAllBytes(Paths.get(filePath)));
                 questionsArray = new JSONArray(jsonString);
@@ -134,9 +167,8 @@ public class startpageController {
                 questionsArray = new JSONArray();
             }
 
-            // Neue Frage hinzufügen
             JSONObject newQuestion = new JSONObject();
-            newQuestion.put("titel", difficulty);
+            newQuestion.put("titel", titel);
             newQuestion.put("frage", question);
             newQuestion.put("antworten", new JSONArray(answers));
             newQuestion.put("richtigeAntwort", (correctAnswer - 1) );
@@ -144,9 +176,8 @@ public class startpageController {
 
             questionsArray.put(newQuestion);
 
-            // JSON-Datei speichern
             try (FileWriter file = new FileWriter(filePath)) {
-                file.write(questionsArray.toString(4)); // Formatierter JSON-Output
+                file.write(questionsArray.toString(4));
             }
 
             showInfoDialog("Question added succesfully!");
@@ -168,23 +199,19 @@ public class startpageController {
         alert.showAndWait();
     }
 
-
     @FXML
-    private Button musicToggleButton; // Reference to the toggle button in the FXML file
-
+    private Button musicToggleButton;
     @FXML
     public void toggleMusic() {
         BackgroundMusic music = BackgroundMusic.getInstance();
         if (music.isPlaying()) {
             music.pause();
-            musicToggleButton.setText("OFF"); // Set the button text to "OFF"
+            musicToggleButton.setText("OFF");
         } else {
             music.play();
-            musicToggleButton.setText("ON"); // Set the button text to "ON"
+            musicToggleButton.setText("ON");
         }
     }
-
-
 
     private void showErrorDialog(String message) {
         Alert alert = new Alert(Alert.AlertType.ERROR, message, ButtonType.OK);
