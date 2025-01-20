@@ -12,9 +12,8 @@ public class BackgroundMusic {
     private static BackgroundMusic instance;
     private MediaPlayer mediaPlayer;
 
-    // Private constructor to prevent direct instantiation
     private BackgroundMusic() {
-        String musicFilePath = "src/main/resources/at/ac/quizmaker/To Be Free.mp3";
+        String musicFilePath = "src/main/resources/at/ac/quizmaker/sounds/To Be Free.mp3";
         try {
             Media media = new Media(new File(musicFilePath).toURI().toString());
             mediaPlayer = new MediaPlayer(media);
@@ -25,7 +24,6 @@ public class BackgroundMusic {
         }
     }
 
-    // Get the singleton instance
     public static BackgroundMusic getInstance() {
         if (instance == null) {
             instance = new BackgroundMusic();
@@ -33,21 +31,18 @@ public class BackgroundMusic {
         return instance;
     }
 
-    // Play the music
     public void play() {
         if (mediaPlayer != null) {
             mediaPlayer.play();
         }
     }
 
-    // Pause the music
     public void pause() {
         if (mediaPlayer != null) {
             mediaPlayer.pause();
         }
     }
 
-    // Check if music is currently playing
     public boolean isPlaying() {
         return mediaPlayer != null && mediaPlayer.getStatus() == MediaPlayer.Status.PLAYING;
     }

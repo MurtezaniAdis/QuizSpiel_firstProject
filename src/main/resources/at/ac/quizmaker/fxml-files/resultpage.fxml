@@ -41,7 +41,7 @@
 
             <Pane prefHeight="37.0" prefWidth="1167.0" />
 
-            <Button fx:id="myButton" alignment="CENTER" contentDisplay="CENTER" mnemonicParsing="false" onAction="#goToStartpage" prefHeight="89.0" prefWidth="221.0" styleClass="neon-button" text="Go to Start Page" textAlignment="CENTER" textFill="WHITE" />
+            <Button fx:id="myButton" alignment="CENTER" contentDisplay="CENTER" mnemonicParsing="false" onAction="#goToStartpage" prefHeight="106.0" prefWidth="257.0" styleClass="neon-button" text="Go to Start Page" textAlignment="CENTER" textFill="WHITE" />
         </VBox>
     </StackPane>
 

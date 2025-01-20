@@ -29,8 +29,7 @@ import java.io.IOException;
  */
 public class resultpageController {
 
-    // Fields
-    private final ButtonSound buttonSound = new ButtonSound(); // Sound utility for button click
+    private final ButtonSound buttonSound = new ButtonSound();
 
     @FXML
     private Button myButton;
@@ -47,18 +46,15 @@ public class resultpageController {
 
     /**
      * Initializes the Result Page.
-     * Sets up fonts, animations, and other configurations.
      */
     @FXML
     public void initialize() {
         // Attach click sound to the button
         myButton.setOnAction(this::handleButtonClick);
 
-        // Add visual effects and animations
         addHaloEffect();
         addPulsingEffect();
 
-        // Load and set the coin image
         loadCoinImage();
     }
 
@@ -110,7 +106,7 @@ public class resultpageController {
 
         // Align and position the coin image
         StackPane.setAlignment(coinImage, Pos.BOTTOM_CENTER);
-        StackPane.setMargin(coinImage, new Insets(0, 0, 50, 0)); // 50px from the bottom
+        StackPane.setMargin(coinImage, new Insets(0, 0, 50, 0));
     }
 
     /**
@@ -118,9 +114,9 @@ public class resultpageController {
      */
     private void addHaloEffect() {
         DropShadow halo = new DropShadow();
-        halo.setColor(Color.GOLD); // Halo color
-        halo.setRadius(50);       // Size of the halo
-        halo.setSpread(0.6);      // Intensity of the halo
+        halo.setColor(Color.GOLD);
+        halo.setRadius(50);
+        halo.setSpread(0.6);// Intensity of the halo
         coinImage.setEffect(halo);
     }
 
@@ -131,7 +127,7 @@ public class resultpageController {
         ScaleTransition scaleTransition = new ScaleTransition(Duration.seconds(1), coinImage);
         scaleTransition.setFromX(1.0); // Start at normal size
         scaleTransition.setFromY(1.0);
-        scaleTransition.setToX(1.1);   // Scale up to 110%
+        scaleTransition.setToX(1.1); // Scale up to 110%
         scaleTransition.setToY(1.1);
         scaleTransition.setAutoReverse(true); // Scale back down
         scaleTransition.setCycleCount(ScaleTransition.INDEFINITE); // Repeat indefinitely
@@ -168,7 +164,6 @@ public class resultpageController {
         int maxPoints = questionCount * 1000;
         double percentage = ((double) points / maxPoints) * 100;
 
-        // Determine the text based on the percentage
         if (percentage == 100) {
             firstWord = "YOU";
             secondWord = "WON";
@@ -202,6 +197,7 @@ public class resultpageController {
             stage.setScene(startPageScene);
 
             System.out.println("Transition to Start Page successful.");
+
         } catch (IOException e) {
             System.err.println("Failed to load startpage.fxml: " + e.getMessage());
             e.printStackTrace();
