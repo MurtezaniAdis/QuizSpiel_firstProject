@@ -37,6 +37,7 @@ public class difficultyController {
 
             // Hole die aktuelle Stage und wechsle zur Gameplay-Szene
             Stage stage = (Stage) ((Node) event.getSource()).getScene().getWindow();
+            stage.setTitle("Gameplay");
             stage.setScene(new Scene(root));
             stage.show();
         } catch (IOException e) {

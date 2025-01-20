@@ -33,6 +33,7 @@ public class startpageController {
             Parent root = loader.load();
 
             Stage stage = (Stage) ((Node) event.getSource()).getScene().getWindow();
+            stage.setTitle("Difficulty");
             stage.setScene(new Scene(root));
             stage.show();
         } catch (IOException e) {

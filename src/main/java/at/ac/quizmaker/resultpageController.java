@@ -193,7 +193,7 @@ public class resultpageController {
             Scene startPageScene = new Scene(fxmlLoader.load());
 
             Stage stage = (Stage) ((Node) actionEvent.getSource()).getScene().getWindow();
-            stage.setTitle("Start Page");
+            stage.setTitle("Startpage");
             stage.setScene(startPageScene);
 
             System.out.println("Transition to Start Page successful.");
