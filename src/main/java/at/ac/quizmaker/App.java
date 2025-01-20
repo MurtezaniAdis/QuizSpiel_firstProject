@@ -10,7 +10,7 @@ import java.io.IOException;
 public class App extends Application {
     @Override
     public void start(Stage stage) throws IOException {
-        FXMLLoader fxmlLoader = new FXMLLoader(App.class.getResource("startpage.fxml"));
+        FXMLLoader fxmlLoader = new FXMLLoader(App.class.getResource("/at/ac/quizmaker/fxml-files/startpage.fxml"));
         Scene scene = new Scene(fxmlLoader.load(), 1280, 720);
         stage.setResizable(false);
         stage.setTitle("Startpage");

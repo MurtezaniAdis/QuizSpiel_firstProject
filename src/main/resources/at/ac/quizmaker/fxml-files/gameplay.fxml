@@ -8,7 +8,7 @@
 <?import javafx.scene.layout.VBox?>
 <?import javafx.scene.text.Font?>
 
-<AnchorPane prefHeight="720.0" prefWidth="1280.0" stylesheets="@gameplay.css" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="at.ac.quizmaker.gameplayController">
+<AnchorPane prefHeight="720.0" prefWidth="1280.0" stylesheets="@../css-files/gameplay.css" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="at.ac.quizmaker.gameplayController">
 
     <!-- Main Content -->
     <VBox id="question" alignment="CENTER" prefHeight="667.0" prefWidth="1240.0" spacing="20.0" AnchorPane.bottomAnchor="33.0" AnchorPane.leftAnchor="20.0" AnchorPane.rightAnchor="20.0" AnchorPane.topAnchor="20.0">

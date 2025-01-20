@@ -261,7 +261,7 @@ public class gameplayController {
      * @throws IOException
      */
     public void goToResultpage(MouseEvent actionEvent) throws IOException {
-        FXMLLoader fxmlLoader = new FXMLLoader(getClass().getResource("resultpage.fxml"));
+        FXMLLoader fxmlLoader = new FXMLLoader(getClass().getResource("/at/ac/quizmaker/fxml-files/resultpage.fxml"));
         Stage stage = (Stage)((Node)actionEvent.getSource()).getScene().getWindow();
         Scene scene = new Scene(fxmlLoader.load());
 
