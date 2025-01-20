@@ -121,17 +121,6 @@
         ]
     },
     {
-        "frage": "What is 3+3?",
-        "titel": "Maths",
-        "richtigeAntwort": 0,
-        "antworten": [
-            "6",
-            "4",
-            "3",
-            "7"
-        ]
-    },
-    {
         "frage": "What is the capital of Canada?",
         "titel": "Capital Cities",
         "richtigeAntwort": 2,
@@ -217,6 +206,83 @@
             "Seaweed",
             "Miso paste",
             "Tofu"
+        ]
+    },
+    {
+        "frage": "Which country is home to the Great Barrier Reef?",
+        "titel": "Geography",
+        "richtigeAntwort": 4,
+        "antworten": [
+            "United States",
+            "Brazil",
+            "South Africa",
+            "Australia"
+        ]
+    },
+    {
+        "frage": "What is the tallest mountain in the world above sea level?",
+        "titel": "Geography",
+        "richtigeAntwort": 3,
+        "antworten": [
+            "K2",
+            "Kangchenjunga",
+            "Mount Everest",
+            "Mount Kilimanjaro"
+        ]
+    },
+    {
+        "frage": "Who is known as the 'Father of Modern Physics'?",
+        "titel": "Science",
+        "richtigeAntwort": 2,
+        "antworten": [
+            "Isaac Newton",
+            "Albert Einstein",
+            "Galileo Galilei",
+            "Niels Bohr"
+        ]
+    },
+    {
+        "frage": "Which language has the most native speakers worldwide?",
+        "titel": "Culture",
+        "richtigeAntwort": 2,
+        "antworten": [
+            "English",
+            "Mandarin Chinese",
+            "Spanish",
+            "Hindi"
+        ]
+    },
+    {
+        "frage": "Who painted the famous artwork 'Starry Night'?",
+        "titel": "Art",
+        "richtigeAntwort": 3,
+        "antworten": [
+            "Pablo Picasso",
+            "Claude Monet",
+            "Vincent van Gogh",
+            "Salvador Dalí"
+        ]
+    },
+    {
+        "frage": "What is the main gas found in the Earth's atmosphere?",
+        "titel": "Science",
+        "richtigeAntwort": 1,
+        "antworten": [
+            "Nitrogen",
+            "Oxygen",
+            "Carbon Dioxide",
+            "Hydrogen"
+        ]
+    },
+    {
+        "frage": "What is the smallest prime number?",
+        "titel": "Mathematics",
+        "richtigeAntwort": 1,
+        "antworten": [
+            "2",
+            "3",
+            "1",
+            "5"
         ]
     }
 ]
