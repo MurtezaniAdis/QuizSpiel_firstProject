@@ -13,7 +13,7 @@ public class App extends Application {
         FXMLLoader fxmlLoader = new FXMLLoader(App.class.getResource("/at/ac/quizmaker/fxml-files/startpage.fxml"));
         Scene scene = new Scene(fxmlLoader.load(), 1280, 720);
         stage.setResizable(false);
-        stage.setTitle("Startpage");
+        stage.setTitle("BugsBusters Project");
         stage.setScene(scene);
         stage.show();
     }
