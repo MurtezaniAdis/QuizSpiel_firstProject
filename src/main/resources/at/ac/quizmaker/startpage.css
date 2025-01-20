@@ -40,3 +40,25 @@
 .custom-alert .content {
     -fx-text-fill: #f6f600;
 }
+
+.toggle-button {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-background-color: black;
+    -fx-background-radius: 30px;
+    -fx-border-color: yellow;
+    -fx-border-width: 2px;
+    -fx-border-radius: 30px;
+    -fx-text-fill: yellow;
+    -fx-pref-width: 60px;
+    -fx-pref-height: 60px;
+}
+
+.toggle-button:hover {
+    -fx-background-color: yellow;
+    -fx-background-radius: 30px;
+    -fx-text-fill: black;
+    -fx-pref-height: 60px;
+    -fx-pref-width: 60px;
+}
+

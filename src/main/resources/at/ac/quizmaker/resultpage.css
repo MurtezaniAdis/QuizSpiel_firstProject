@@ -7,10 +7,6 @@
     -fx-background-position: center;          /* Ensure the image stays centered */
 }
 
-.dim-overlay {
-    -fx-background-color: rgba(0, 0, 0, 0.5); /* Black overlay with 50% opacity */
-}
-
 /* Coin Image Glow */
 .coin-image {
     -fx-effect: dropshadow(gaussian, gold, 20, 0.8, 0, 0);
@@ -19,20 +15,49 @@
 
 /* Neon Button */
 .neon-button {
-    -fx-background-color: rgba(0, 0, 0, 0); /* Semi-transparent black background */
-    -fx-text-fill: black; /* Button text color */
-    -fx-font-size: 25px; /* Default font size */
-    -fx-font-weight: bold; /* Bold text */
-    -fx-border-color: transparent; /* No border by default */
-    -fx-border-width: 0; /* No border width */
+    -fx-background-color: rgba(0, 0, 0, 0);
+    -fx-text-fill: black;
+    -fx-font-size: 25px;
+    -fx-font-weight: bold;
+    -fx-border-color: transparent;
+    -fx-border-width: 0;
 }
 
 /* Hover effect for the neon button */
 .neon-button:hover {
-    -fx-font-size: 30px; /* Increase font size on hover */
-    -fx-text-fill: black; /* Change text color on hover */
-
+    -fx-font-size: 28px;
+    -fx-text-fill: black;
 }
+
+.game-over-label {
+    -fx-font-size: 50px;
+    -fx-font-weight: bold;
+    -fx-text-fill: yellow;
+}
+
+.toggle-button {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-background-color: black;
+    -fx-background-radius: 30px;
+    -fx-border-color: yellow;
+    -fx-border-width: 2px;
+    -fx-border-radius: 30px;
+    -fx-text-fill: yellow;
+    -fx-pref-width: 60px;
+    -fx-pref-height: 60px;
+}
+
+.toggle-button:hover {
+    -fx-background-color: yellow;
+    -fx-background-radius: 30px;
+    -fx-text-fill: black;
+    -fx-pref-height: 60px;
+    -fx-pref-width: 60px;
+}
+
+
+
 
 
 

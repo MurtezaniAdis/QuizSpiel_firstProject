@@ -1,5 +1,6 @@
 package controllers;
 
+import at.ac.quizmaker.BackgroundMusic;
 import javafx.event.ActionEvent;
 import javafx.fxml.FXML;
 import javafx.fxml.FXMLLoader;
@@ -98,6 +99,22 @@ public class difficultyController {
             alert.showAndWait();
         }
     }
+
+    @FXML
+    private Button musicToggleButton;
+
+    @FXML
+    public void toggleMusic() {
+        BackgroundMusic music = BackgroundMusic.getInstance();
+        if (music.isPlaying()) {
+            music.pause();
+            musicToggleButton.setText("OFF");
+        } else {
+            music.play();
+            musicToggleButton.setText("ON");
+        }
+    }
+
 
 
     public static int getQuestionCount() {

@@ -3,89 +3,84 @@
 <?import javafx.geometry.Insets?>
 <?import javafx.scene.control.Button?>
 <?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.layout.HBox?>
 <?import javafx.scene.layout.VBox?>
 <?import javafx.scene.text.Font?>
 
-<HBox prefHeight="720.0" prefWidth="1280.0" stylesheets="@gameplay.css" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="at.ac.quizmaker.gameplayController">
-    <VBox id="question" alignment="CENTER" prefHeight="720.0" prefWidth="1280.0" spacing="20.0">
-        <padding>
-            <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
-        </padding>
-      <HBox prefHeight="40.0" prefWidth="928.0" spacing="40.0">
-         <children>
-            <Label fx:id="changeQuestionButton" alignment="CENTER" onMouseClicked="#changeQuestion" prefHeight="40.0" prefWidth="120.0" styleClass="joker" text="Change question">
-               <font>
-                  <Font name="System Bold" size="14.0" />
-               </font>
-            </Label>
-            <Label fx:id="fifty" alignment="CENTER" onMouseClicked="#useFifty" prefHeight="40.0" prefWidth="68.0" styleClass="joker" text="50/50">
-               <font>
-                  <Font name="System Bold" size="14.0" />
-               </font>
-            </Label>
-         </children>
-         <padding>
-            <Insets left="300.0" right="110.0" />
-         </padding>
-      </HBox>
-        <Label fx:id="questionTitle" prefHeight="53.0" prefWidth="643.0" text="Obst">
-          <font>
-              <Font name="System Bold Italic" size="36.0" />
-          </font>
-        </Label>
-        <Label fx:id="questionText" prefHeight="27.0" prefWidth="638.0" text="Welche Farbe hat Apfel?">
-         <font>
-            <Font name="System Bold Italic" size="18.0" />
-         </font></Label>
-        <VBox prefHeight="290.0" prefWidth="860.0">
-            <HBox alignment="CENTER" prefHeight="140.0" prefWidth="839.0" spacing="40.0">
-                <opaqueInsets>
-                    <Insets />
-                </opaqueInsets>
-                <VBox.margin>
-                    <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
-                </VBox.margin>
-            <Label fx:id="optionA" maxHeight="90.0" maxWidth="310.0" onMouseClicked="#checkAnswer" prefHeight="90.0" prefWidth="310.0" styleClass="option" text="Gelb">
-               <padding>
-                  <Insets left="20.0" />
-               </padding>
-            </Label>
-            <Label fx:id="optionB" maxHeight="90.0" maxWidth="310.0" onMouseClicked="#checkAnswer" prefHeight="90.0" prefWidth="310.0" styleClass="option" text="Rot">
-               <padding>
-                  <Insets left="20.0" />
-               </padding>
-            </Label>
-            </HBox>
-            <HBox alignment="CENTER" prefHeight="140.0" prefWidth="839.0" spacing="40.0">
-                <VBox.margin>
-                    <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
-                </VBox.margin>
+<AnchorPane prefHeight="720.0" prefWidth="1280.0" stylesheets="@gameplay.css" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="at.ac.quizmaker.gameplayController">
+
+    <!-- Main Content -->
+    <VBox id="question" alignment="CENTER" prefHeight="667.0" prefWidth="1240.0" spacing="20.0" AnchorPane.bottomAnchor="33.0" AnchorPane.leftAnchor="20.0" AnchorPane.rightAnchor="20.0" AnchorPane.topAnchor="20.0">
+        <!-- Jokers -->
+        <HBox spacing="40.0">
             <children>
-               <Label fx:id="optionC" maxHeight="90.0" maxWidth="310.0" onMouseClicked="#checkAnswer" prefHeight="90.0" prefWidth="310.0" styleClass="option" text="Grün">
-                  <padding>
-                     <Insets left="20.0" />
-                  </padding>
-               </Label>
-               <Label fx:id="optionD" maxHeight="90.0" maxWidth="310.0" onMouseClicked="#checkAnswer" prefHeight="90.0" prefWidth="310.0" styleClass="option" text="Blau">
-                  <padding>
-                     <Insets left="20.0" />
-                  </padding>
-               </Label>
+                <Label fx:id="changeQuestionButton" alignment="CENTER" onMouseClicked="#changeQuestion" prefHeight="40.0" prefWidth="120.0" styleClass="joker" text="Change question">
+                    <font>
+                        <Font name="System Bold" size="14.0" />
+                    </font>
+                </Label>
+                <Label fx:id="fifty" alignment="CENTER" onMouseClicked="#useFifty" prefHeight="40.0" prefWidth="68.0" styleClass="joker" text="50/50">
+                    <font>
+                        <Font name="System Bold" size="14.0" />
+                    </font>
+                </Label>
             </children>
+            <padding>
+                <Insets left="300.0" right="110.0" />
+            </padding>
+        </HBox>
+
+        <!-- Question Title -->
+        <Label fx:id="questionTitle" prefHeight="53.0" prefWidth="643.0" text="Obst">
+            <font>
+                <Font name="System Bold" size="36.0" />
+            </font>
+        </Label>
+
+        <!-- Question Text -->
+        <Label fx:id="questionText" prefHeight="27.0" prefWidth="638.0" text="Welche Farbe hat Apfel?">
+            <font>
+                <Font name="System Bold" size="18.0" />
+            </font>
+        </Label>
+
+        <!-- Answer Options -->
+        <VBox prefHeight="290.0" prefWidth="860.0">
+            <HBox alignment="CENTER" prefHeight="179.0" prefWidth="1240.0" spacing="40.0">
+                <Label fx:id="optionA" maxHeight="90.0" maxWidth="310.0" onMouseClicked="#checkAnswer" prefHeight="90.0" prefWidth="310.0" styleClass="option" text="Gelb">
+                    <padding>
+                        <Insets left="20.0" />
+                    </padding>
+                </Label>
+                <Label fx:id="optionB" maxHeight="90.0" maxWidth="310.0" onMouseClicked="#checkAnswer" prefHeight="90.0" prefWidth="310.0" styleClass="option" text="Rot">
+                    <padding>
+                        <Insets left="20.0" />
+                    </padding>
+                </Label>
+            </HBox>
+            <HBox alignment="CENTER" spacing="40.0">
+                <Label fx:id="optionC" maxHeight="90.0" maxWidth="310.0" onMouseClicked="#checkAnswer" prefHeight="90.0" prefWidth="310.0" styleClass="option" text="Grün">
+                    <padding>
+                        <Insets left="20.0" />
+                    </padding>
+                </Label>
+                <Label fx:id="optionD" maxHeight="90.0" maxWidth="310.0" onMouseClicked="#checkAnswer" prefHeight="90.0" prefWidth="310.0" styleClass="option" text="Blau">
+                    <padding>
+                        <Insets left="20.0" />
+                    </padding>
+                </Label>
             </HBox>
         </VBox>
-      <Label fx:id="goToResultpage" alignment="CENTER" onMouseClicked="#goToResultpage" prefHeight="53.0" prefWidth="178.0" styleClass="goToResultpage" text="Go To Resultpage">
-         <font>
-            <Font size="18.0" />
-         </font></Label>
-      <HBox alignment="BOTTOM_RIGHT">
-         <children>
-            <Button mnemonicParsing="false" text="On/OFF" />
-         </children>
-         <VBox.margin>
-            <Insets />
-         </VBox.margin>
-      </HBox>
+
+        <!-- Go To Result Page Button -->
+        <Label fx:id="goToResultpage" alignment="CENTER" onMouseClicked="#goToResultpage" prefHeight="53.0" prefWidth="178.0" styleClass="goToResultpage" text="Go To Resultpage">
+            <font>
+                <Font size="18.0" />
+            </font>
+        </Label>
     </VBox>
-</HBox>
+
+    <!-- Floating Music Toggle Button -->
+    <Button fx:id="musicToggleButton" onAction="#toggleMusic" prefHeight="60.0" prefWidth="60.0" styleClass="toggle-button" text="ON" AnchorPane.bottomAnchor="20.0" AnchorPane.rightAnchor="20.0" />
+</AnchorPane>

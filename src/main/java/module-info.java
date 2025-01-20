@@ -5,6 +5,7 @@ module at.ac.quizmaker {
     requires com.google.gson;
     opens at.ac.quizmaker to com.google.gson, javafx.fxml;
     requires org.json;
+    requires javafx.media;
 
 
     exports at.ac.quizmaker;

@@ -1,15 +1,13 @@
 package controllers;
 
+import at.ac.quizmaker.BackgroundMusic;
 import javafx.event.ActionEvent;
 import javafx.fxml.FXML;
 import javafx.fxml.FXMLLoader;
 import javafx.scene.Node;
 import javafx.scene.Parent;
 import javafx.scene.Scene;
-import javafx.scene.control.Alert;
-import javafx.scene.control.ButtonType;
-import javafx.scene.control.DialogPane;
-import javafx.scene.control.TextInputDialog;
+import javafx.scene.control.*;
 import javafx.stage.Stage;
 import org.json.JSONArray;
 import org.json.JSONObject;
@@ -156,6 +154,24 @@ public class startpageController {
 
         alert.showAndWait();
     }
+
+
+    @FXML
+    private Button musicToggleButton; // Reference to the toggle button in the FXML file
+
+    @FXML
+    public void toggleMusic() {
+        BackgroundMusic music = BackgroundMusic.getInstance();
+        if (music.isPlaying()) {
+            music.pause();
+            musicToggleButton.setText("OFF"); // Set the button text to "OFF"
+        } else {
+            music.play();
+            musicToggleButton.setText("ON"); // Set the button text to "ON"
+        }
+    }
+
+
 
     private void showErrorDialog(String message) {
         Alert alert = new Alert(Alert.AlertType.ERROR, message, ButtonType.OK);

@@ -7,6 +7,7 @@ import javafx.fxml.FXML;
 import javafx.fxml.FXMLLoader;
 import javafx.scene.Node;
 import javafx.scene.Scene;
+import javafx.scene.control.Button;
 import javafx.scene.control.Label;
 import javafx.scene.input.MouseEvent;
 import javafx.stage.Stage;
@@ -37,6 +38,8 @@ public class gameplayController {
     @FXML private Label optionB;
     @FXML private Label optionC;
     @FXML private Label optionD;
+
+    @FXML private Button musicToggleButton;
 
     @FXML private Label goToResultpage;
 
@@ -238,6 +241,21 @@ public class gameplayController {
     }
 
     /**
+     * Toggles background music on or off.
+     */
+    @FXML
+    public void toggleMusic() {
+        BackgroundMusic music = BackgroundMusic.getInstance();
+        if (music.isPlaying()) {
+            music.pause();
+            musicToggleButton.setText("OFF");
+        } else {
+            music.play();
+            musicToggleButton.setText("ON");
+        }
+    }
+
+    /**
      * Navigates to the result page
      * @param actionEvent: the stage
      * @throws IOException
@@ -248,7 +266,7 @@ public class gameplayController {
         Scene scene = new Scene(fxmlLoader.load());
 
         resultpageController controller = fxmlLoader.getController();
-        controller.displayResult(points);
+        controller.displayResult(points, questionsCount);
 
         stage.setTitle("Resultpage");
         stage.setScene(scene);
