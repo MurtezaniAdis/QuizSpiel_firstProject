@@ -143,7 +143,7 @@ public class resultpageController {
     @FXML
     public void handleButtonClick(ActionEvent event) {
         // Play the sound
-        new Thread(() -> buttonSound.playSound("src/main/resources/at/ac/quizmaker/button-click.wav")).start();
+        new Thread(() -> buttonSound.playSound("src/main/resources/at/ac/quizmaker/sonstiges/button-click.wav")).start();
 
         // Delay the transition to allow the sound to play
         Timeline timeline = new Timeline(new KeyFrame(Duration.seconds(1), e -> goToStartpage(event)));
