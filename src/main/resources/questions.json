@@ -211,7 +211,7 @@
     {
         "frage": "Which country is home to the Great Barrier Reef?",
         "titel": "Geography",
-        "richtigeAntwort": 4,
+        "richtigeAntwort": 3,
         "antworten": [
             "United States",
             "Brazil",
@@ -222,7 +222,7 @@
     {
         "frage": "What is the tallest mountain in the world above sea level?",
         "titel": "Geography",
-        "richtigeAntwort": 3,
+        "richtigeAntwort": 2,
         "antworten": [
             "K2",
             "Kangchenjunga",
@@ -233,7 +233,7 @@
     {
         "frage": "Who is known as the 'Father of Modern Physics'?",
         "titel": "Science",
-        "richtigeAntwort": 2,
+        "richtigeAntwort": 1,
         "antworten": [
             "Isaac Newton",
             "Albert Einstein",
@@ -244,7 +244,7 @@
     {
         "frage": "Which language has the most native speakers worldwide?",
         "titel": "Culture",
-        "richtigeAntwort": 2,
+        "richtigeAntwort": 1,
         "antworten": [
             "English",
             "Mandarin Chinese",
@@ -255,7 +255,7 @@
     {
         "frage": "Who painted the famous artwork 'Starry Night'?",
         "titel": "Art",
-        "richtigeAntwort": 3,
+        "richtigeAntwort": 2,
         "antworten": [
             "Pablo Picasso",
             "Claude Monet",
@@ -266,7 +266,7 @@
     {
         "frage": "What is the main gas found in the Earth's atmosphere?",
         "titel": "Science",
-        "richtigeAntwort": 1,
+        "richtigeAntwort": 0,
         "antworten": [
             "Nitrogen",
             "Oxygen",
@@ -277,7 +277,7 @@
     {
         "frage": "What is the smallest prime number?",
         "titel": "Mathematics",
-        "richtigeAntwort": 1,
+        "richtigeAntwort": 0,
         "antworten": [
             "2",
             "3",
