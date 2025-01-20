@@ -20,14 +20,16 @@ import java.util.Optional;
 
 public class startpageController {
 
+    /**
+     * to start the game
+     * @param event -> buttonclick
+     */
     @FXML
     private void startGame(ActionEvent event) {
         try {
-            // Lade die Gameplay-FXML-Datei
-            FXMLLoader loader = new FXMLLoader(getClass().getResource("/at/ac/quizmaker/difficulty.fxml"));
+            FXMLLoader loader = new FXMLLoader(getClass().getResource("/at/ac/quizmaker/fxml-files/difficulty.fxml"));
             Parent root = loader.load();
 
-            // Hole die aktuelle Stage und wechsle zur Gameplay-Szene
             Stage stage = (Stage) ((Node) event.getSource()).getScene().getWindow();
             stage.setScene(new Scene(root));
             stage.show();
@@ -42,6 +44,10 @@ public class startpageController {
         }
     }
 
+    /**
+     * adding a question to the JSON-File
+     * @param event -> buttonclick
+     */
     @FXML
     private void addQuestion(ActionEvent event) {
         try {
@@ -108,6 +114,13 @@ public class startpageController {
     }
 
 
+    /**
+     * saving the question to the JSON-File
+     * @param question
+     * @param answers
+     * @param correctAnswer
+     * @param difficulty
+     */
     private void saveQuestionToJson(String question, String[] answers, int correctAnswer, String difficulty) {
         try {
             String filePath = "src/main/resources/questions.json";
@@ -149,7 +162,7 @@ public class startpageController {
         alert.setHeaderText(null);
 
         DialogPane dialogPane = alert.getDialogPane();
-        dialogPane.getStylesheets().add(getClass().getResource("/at/ac/quizmaker/startpage.css").toExternalForm());
+        dialogPane.getStylesheets().add(getClass().getResource("/at/ac/quizmaker/css-files/startpage.css").toExternalForm());
         dialogPane.getStyleClass().add("custom-alert");
 
         alert.showAndWait();
@@ -179,7 +192,7 @@ public class startpageController {
         alert.setHeaderText(null);
 
         DialogPane dialogPane = alert.getDialogPane();
-        dialogPane.getStylesheets().add(getClass().getResource("/at/ac/quizmaker/startpage.css").toExternalForm());
+        dialogPane.getStylesheets().add(getClass().getResource("/at/ac/quizmaker/css-files/startpage.css").toExternalForm());
         dialogPane.getStyleClass().add("custom-alert");
 
         alert.showAndWait();

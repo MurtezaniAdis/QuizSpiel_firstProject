@@ -101,7 +101,7 @@ public class resultpageController {
         }
 
         try {
-            coinImage.setImage(new Image(getClass().getResource("/at/ac/quizmaker/coin.png").toExternalForm()));
+            coinImage.setImage(new Image(getClass().getResource("/at/ac/quizmaker/sonstiges/coin.png").toExternalForm()));
             System.out.println("Coin image loaded successfully");
         } catch (Exception e) {
             System.err.println("Failed to load coin image: " + e.getMessage());
@@ -194,7 +194,7 @@ public class resultpageController {
     @FXML
     public void goToStartpage(ActionEvent actionEvent) {
         try {
-            FXMLLoader fxmlLoader = new FXMLLoader(getClass().getResource("startpage.fxml"));
+            FXMLLoader fxmlLoader = new FXMLLoader(getClass().getResource("/at/ac/quizmaker/fxml-files/startpage.fxml"));
             Scene startPageScene = new Scene(fxmlLoader.load());
 
             Stage stage = (Stage) ((Node) actionEvent.getSource()).getScene().getWindow();

@@ -1,8 +1,17 @@
 .root {
-    -fx-background-image: url("startpage_Background.jpg");
+    -fx-background-image: url("../Backgrounds/gameplay_Background.jpg");
     -fx-background-size: cover; /* Scale the image to cover the entire scene */
     -fx-background-repeat: no-repeat; /* Prevent tiling */
+}
 
+.label{
+    -fx-text-fill: yellow;
+}
+
+.joker{
+    -fx-background-color: yellow;
+    -fx-text-fill: black;
+    -fx-background-radius: 10px;
 }
 
 .option{
@@ -20,8 +29,27 @@
     -fx-text-fill: black;
 }
 
-.label{
-    -fx-text-fill: yellow;
+.rightAnswer{
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-background-color: #5ee153;
+    -fx-text-fill: black;
+    -fx-background-radius: 20px;
+}
+
+.wrongAnswer{
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-background-color: #e63a3a;
+    -fx-text-fill: black;
+    -fx-background-radius: 20px;
+}
+
+.goToResultpage{
+    -fx-font-weight: bold;
+    -fx-background-color: yellow;
+    -fx-text-fill: black;
+    -fx-background-radius: 10px;
 }
 
 .toggle-button {
@@ -44,3 +72,4 @@
     -fx-pref-height: 60px;
     -fx-pref-width: 60px;
 }
+

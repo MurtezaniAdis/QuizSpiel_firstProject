@@ -21,14 +21,15 @@ public class difficultyController {
 
     private static int questionCount; // Anzahl der Fragen basierend auf der Schwierigkeitsstufe
 
-    @FXML
-    private Button easyButton, mediumButton, hardButton;
-
+    /**
+     * for the easy difficulty rating
+     * @param event
+     */
     @FXML
     private void selectEasy(ActionEvent event) {
         try {
             // Lade die Gameplay-FXML-Datei
-            FXMLLoader loader = new FXMLLoader(getClass().getResource("/at/ac/quizmaker/gameplay.fxml"));
+            FXMLLoader loader = new FXMLLoader(getClass().getResource("/at/ac/quizmaker/fxml-files/gameplay.fxml"));
             Parent root = loader.load();
 
             gameplayController controller = loader.getController();
@@ -50,11 +51,15 @@ public class difficultyController {
 
     }
 
+    /**
+     * for the medium difficulty rating
+     * @param event
+     */
     @FXML
     private void selectMedium(ActionEvent event) {
         try {
             // Lade die Gameplay-FXML-Datei
-            FXMLLoader loader = new FXMLLoader(getClass().getResource("/at/ac/quizmaker/gameplay.fxml"));
+            FXMLLoader loader = new FXMLLoader(getClass().getResource("/at/ac/quizmaker/fxml-files/gameplay.fxml"));
             Parent root = loader.load();
 
             gameplayController controller = loader.getController();
@@ -75,11 +80,15 @@ public class difficultyController {
         }
     }
 
+    /**
+     * for the hard difficulty rating
+     * @param event
+     */
     @FXML
     private void selectHard(ActionEvent event) {
         try {
             // Lade die Gameplay-FXML-Datei
-            FXMLLoader loader = new FXMLLoader(getClass().getResource("/at/ac/quizmaker/gameplay.fxml"));
+            FXMLLoader loader = new FXMLLoader(getClass().getResource("/at/ac/quizmaker/fxml-files/gameplay.fxml"));
             Parent root = loader.load();
 
             gameplayController controller = loader.getController();
@@ -113,11 +122,5 @@ public class difficultyController {
             music.play();
             musicToggleButton.setText("ON");
         }
-    }
-
-
-
-    public static int getQuestionCount() {
-        return questionCount; // Zugriff auf die Anzahl der Fragen
     }
 }
