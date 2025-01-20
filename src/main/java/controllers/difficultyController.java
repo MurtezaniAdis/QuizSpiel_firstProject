@@ -28,14 +28,12 @@ public class difficultyController {
     @FXML
     private void selectEasy(ActionEvent event) {
         try {
-            // Lade die Gameplay-FXML-Datei
             FXMLLoader loader = new FXMLLoader(getClass().getResource("/at/ac/quizmaker/fxml-files/gameplay.fxml"));
             Parent root = loader.load();
 
             gameplayController controller = loader.getController();
             controller.setDifficulty(0);
 
-            // Hole die aktuelle Stage und wechsle zur Gameplay-Szene
             Stage stage = (Stage) ((Node) event.getSource()).getScene().getWindow();
             stage.setTitle("Gameplay");
             stage.setScene(new Scene(root));
@@ -43,7 +41,6 @@ public class difficultyController {
         } catch (IOException e) {
             e.printStackTrace();
 
-            // Fehlerdialog anzeigen
             Alert alert = new Alert(Alert.AlertType.ERROR, "The gameplay page could not be loaded.", ButtonType.OK);
             alert.setTitle("error");
             alert.setHeaderText("Loading error");
@@ -59,21 +56,18 @@ public class difficultyController {
     @FXML
     private void selectMedium(ActionEvent event) {
         try {
-            // Lade die Gameplay-FXML-Datei
             FXMLLoader loader = new FXMLLoader(getClass().getResource("/at/ac/quizmaker/fxml-files/gameplay.fxml"));
             Parent root = loader.load();
 
             gameplayController controller = loader.getController();
             controller.setDifficulty(1);
 
-            // Hole die aktuelle Stage und wechsle zur Gameplay-Szene
             Stage stage = (Stage) ((Node) event.getSource()).getScene().getWindow();
             stage.setScene(new Scene(root));
             stage.show();
         } catch (IOException e) {
             e.printStackTrace();
 
-            // Fehlerdialog anzeigen
             Alert alert = new Alert(Alert.AlertType.ERROR, "The gameplay page could not be loaded.", ButtonType.OK);
             alert.setTitle("error");
             alert.setHeaderText("Loading error");
@@ -88,21 +82,18 @@ public class difficultyController {
     @FXML
     private void selectHard(ActionEvent event) {
         try {
-            // Lade die Gameplay-FXML-Datei
             FXMLLoader loader = new FXMLLoader(getClass().getResource("/at/ac/quizmaker/fxml-files/gameplay.fxml"));
             Parent root = loader.load();
 
             gameplayController controller = loader.getController();
             controller.setDifficulty(2);
 
-            // Hole die aktuelle Stage und wechsle zur Gameplay-Szene
             Stage stage = (Stage) ((Node) event.getSource()).getScene().getWindow();
             stage.setScene(new Scene(root));
             stage.show();
         } catch (IOException e) {
             e.printStackTrace();
 
-            // Fehlerdialog anzeigen
             Alert alert = new Alert(Alert.AlertType.ERROR, "The gameplay page could not be loaded.", ButtonType.OK);
             alert.setTitle("error");
             alert.setHeaderText("Loading error");

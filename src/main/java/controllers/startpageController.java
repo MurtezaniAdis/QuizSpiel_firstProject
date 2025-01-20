@@ -68,14 +68,12 @@ public class startpageController {
             dialog.setTitle("Add New Question");
             dialog.setHeaderText("Enter the question details:");
 
-            //Layout für die Eingabefelder
             GridPane gridPane = new GridPane();
             gridPane.setHgap(10);
             gridPane.setVgap(10);
             gridPane.setPadding(new Insets(20, 150, 10, 10));
 
 
-            //Textfelder werden erstellt
             TextField titelField = new TextField();
             titelField.setPromptText("Topic/Category");
 
@@ -97,7 +95,6 @@ public class startpageController {
             TextField correctAnswerField = new TextField();
             correctAnswerField.setPromptText("Correct Answer (1-4)");
 
-            //Eingabefelder mit Layout (Label) und Gridpane
             gridPane.add(new Label("Topic/Category:"), 0, 0);
             gridPane.add(titelField, 1, 0);
             gridPane.add(new Label("Question:"), 0, 1);
