@@ -284,5 +284,16 @@
             "1",
             "5"
         ]
+    },
+    {
+        "frage": "What is 3+3?",
+        "titel": "Maths",
+        "richtigeAntwort": -1,
+        "antworten": [
+            "6",
+            "3",
+            "7",
+            "13"
+        ]
     }
 ]

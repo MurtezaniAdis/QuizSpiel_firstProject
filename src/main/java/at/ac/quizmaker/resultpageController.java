@@ -77,15 +77,15 @@ public class resultpageController {
     /**
      * Loads a custom font and applies it to the result labels.
      */
-    private void loadCustomFont() {
-        Font zeroHourFont = Font.loadFont(getClass().getResourceAsStream("/at/ac/quizmaker/fonts/ZeroHour.ttf"), 90);
-        if (zeroHourFont != null) {
-            gameOverText1.setFont(zeroHourFont);
-            gameOverText2.setFont(zeroHourFont);
-        } else {
-            System.err.println("Failed to load custom font: Zero Hour");
-        }
-    }
+//    private void loadCustomFont() {
+//        Font zeroHourFont = Font.loadFont(getClass().getResourceAsStream("/at/ac/quizmaker/fonts/ZeroHour.ttf"), 90);
+//        if (zeroHourFont != null) {
+//            gameOverText1.setFont(zeroHourFont);
+//            gameOverText2.setFont(zeroHourFont);
+//        } else {
+//            System.err.println("Failed to load custom font: Zero Hour");
+//        }
+//    }
 
     /**
      * Loads the coin image and configures its alignment and margin.
