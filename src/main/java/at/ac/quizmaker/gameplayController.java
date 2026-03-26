@@ -236,7 +236,7 @@ public class gameplayController {
         }
 
         PauseTransition delay = new PauseTransition(Duration.seconds(2));
-        delay.setOnFinished(_ -> loadQuestionOnDisplay());
+        delay.setOnFinished(e -> loadQuestionOnDisplay());
         delay.play();
     }
 
