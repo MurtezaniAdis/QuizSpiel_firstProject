@@ -28,9 +28,6 @@ git clone https://github.com/MurtezaniAdis/QuizSpiel_firstProject.git
 2. Projekt öffnen
 3. Im Projektfolder "QuizSpiel_firstProject" dann Projekt mit "./gradlew run" starten
 
-
-## 🗂️ Projektstruktur
-
 ---
 
 ## 🛠️ Tech Stack
